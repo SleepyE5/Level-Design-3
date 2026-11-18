@@ -28,8 +28,6 @@ If sprites show up pink or missing, LFS wasn't installed before cloning. Run `gi
 | `Assets/_Project/Levels/<Level>` | Each level's scene, profile, art, audio and prefab variants |
 | `Assets/_Project/Scenes` | Main menu |
 
-Full setup notes, prefab list, level metrics and controls are in [SETUP.md](SETUP.md).
-
 ## Who works where
 
 | Level | Scene | Owner |
@@ -38,7 +36,7 @@ Full setup notes, prefab list, level metrics and controls are in [SETUP.md](SETU
 | Level 2 | `Levels/Level2_Mid/Level2_Mid.unity` | Enrico |
 | Level 3 | `Levels/Level3_Finale/Level3_Finale.unity` | |
 
-Level 1 and Level 3 scenes don't exist yet. Whoever owns the level creates the scene in their folder and adds it to **File > Build Profiles > Scene List** (MainMenu, Level1_Intro, Level2_Mid, Level3_Finale). Until Level1_Intro exists, use Level Select in the main menu.
+Level 1 and Level 3 start as empty starter scenes with the player, camera, UI, checkpoint, kill zone and exit already set up. Build your level in your own scene and leave those systems in place. All four scenes are already in the build list.
 
 ## Rules to avoid merge conflicts
 
