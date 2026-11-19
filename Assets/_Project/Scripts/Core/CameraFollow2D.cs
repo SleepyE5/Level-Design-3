@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// Smooth follow with a little look-ahead in the direction of travel
+// Smooth follow with look-ahead. Narrower screens zoom out so the 16:9 view always fits.
 public class CameraFollow2D : MonoBehaviour
 {
     [SerializeField] private Transform target;
@@ -9,9 +9,24 @@ public class CameraFollow2D : MonoBehaviour
     [SerializeField] private float lookAhead = 2f;
     [SerializeField] private float lookAheadSmoothing = 3f;
 
+    [Header("Screen Fit")]
+    [Tooltip("Orthographic size on a 16:9 screen. 0 uses the camera's own size.")]
+    [SerializeField] private float referenceSize;
+    [SerializeField] private float referenceAspect = 16f / 9f;
+
     private Vector3 velocity;
     private float currentLookAhead;
     private Rigidbody2D targetBody;
+    private Camera cam;
+    private float lastAspect;
+
+    private void Awake()
+    {
+        cam = GetComponent<Camera>();
+        if (cam != null && referenceSize <= 0f)
+            referenceSize = cam.orthographicSize;
+        FitToScreen();
+    }
 
     private void Start()
     {
@@ -31,6 +46,7 @@ public class CameraFollow2D : MonoBehaviour
 
     private void LateUpdate()
     {
+        FitToScreen();
         if (target == null)
             return;
 
@@ -38,6 +54,14 @@ public class CameraFollow2D : MonoBehaviour
         currentLookAhead = Mathf.Lerp(currentLookAhead, direction * lookAhead, lookAheadSmoothing * Time.deltaTime);
 
         transform.position = Vector3.SmoothDamp(transform.position, GetTargetPosition(), ref velocity, smoothTime);
+    }
+
+    private void FitToScreen()
+    {
+        if (cam == null || !cam.orthographic || Mathf.Approximately(cam.aspect, lastAspect))
+            return;
+        lastAspect = cam.aspect;
+        cam.orthographicSize = cam.aspect < referenceAspect ? referenceSize * referenceAspect / cam.aspect : referenceSize;
     }
 
     // Snap straight to the target, e.g. after a respawn
