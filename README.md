@@ -1,7 +1,5 @@
 # Level Design 3 - Group 8
 
-2D platformer set in a ruined future city. You play as Mother Nature, climbing the wreckage and bringing the plants back.
-
 Built in **Unity 6000.0.80f1** (URP 2D). Use exactly this version so scenes and prefabs don't get upgraded.
 
 ## Getting the project
