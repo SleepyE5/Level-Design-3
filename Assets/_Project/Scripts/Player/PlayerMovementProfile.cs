@@ -56,10 +56,10 @@ public class PlayerMovementProfile : ScriptableObject
     [SerializeField] private float wallRunDuration = 1.2f;
     [Tooltip("Upward speed is capped to this when a run starts, so jumping in can't carry you up the wall.")]
     [SerializeField] private float wallRunEntryLift = 1f;
-    [Tooltip("Seconds the run stays level before it starts to sink.")]
+    [Tooltip("Seconds the run follows the panel before it starts to sink.")]
     [SerializeField] private float wallRunHoldTime = 0.4f;
     [SerializeField] private float wallRunMaxSinkSpeed = 3f;
-    [Tooltip("How quickly vertical speed settles to the run's height.")]
+    [Tooltip("How quickly speed settles toward the panel's running direction.")]
     [SerializeField] private float wallRunVerticalDamping = 14f;
     [Tooltip("Extra forward speed when jumping off a wall run.")]
     [SerializeField] private float wallRunJumpBoost = 3f;

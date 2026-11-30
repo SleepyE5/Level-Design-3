@@ -52,7 +52,7 @@ public class CheckpointManager : MonoBehaviour
         foreach (MonoBehaviour behaviour in FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include, FindObjectsSortMode.None))
         {
             if (behaviour is IResettable resettable)
-                resettables.Add(resettable);
+                Register(resettable);
         }
     }
 

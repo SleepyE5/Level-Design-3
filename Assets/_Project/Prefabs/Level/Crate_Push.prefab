@@ -97,7 +97,7 @@ BoxCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 02ed1e84c2a748148cb03fbb531cb924, type: 2}
   m_IncludeLayers: {serializedVersion: 2, m_Bits: 0}
   m_ExcludeLayers: {serializedVersion: 2, m_Bits: 0}
   m_LayerOverridePriority: 0

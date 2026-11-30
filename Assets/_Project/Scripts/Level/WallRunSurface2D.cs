@@ -9,7 +9,29 @@ public class WallRunSurface2D : MonoBehaviour
 
     private Collider2D col;
 
-    public Bounds Bounds => col.bounds;
+    public Vector2 RunAxis
+    {
+        get
+        {
+            Vector2 axis = transform.TransformVector(Vector2.right).normalized;
+            return axis.x < 0f ? -axis : axis;
+        }
+    }
+
+    public float DistanceAboveBottom(Vector2 position, Vector2 up)
+    {
+        if (col is BoxCollider2D box)
+        {
+            float bottomSide = Vector2.Dot(transform.TransformVector(Vector2.up), up) >= 0f ? -1f : 1f;
+            Vector2 bottom = transform.TransformPoint(box.offset + Vector2.up * (box.size.y * 0.5f * bottomSide));
+            return Vector2.Dot(position - bottom, up);
+        }
+
+        Bounds bounds = col.bounds;
+        float bottomProjection = Vector2.Dot(bounds.center, up)
+            - Mathf.Abs(up.x) * bounds.extents.x - Mathf.Abs(up.y) * bounds.extents.y;
+        return Vector2.Dot(position, up) - bottomProjection;
+    }
 
     private void Awake()
     {

@@ -91,6 +91,8 @@ public class PlayerController2D : MonoBehaviour
     private float dashEndTime;
     private float nextDashTime;
     private int airDashesUsed;
+    private readonly List<Collider2D> dashZoneOverlaps = new List<Collider2D>();
+    private readonly List<RaycastHit2D> dashZoneHits = new List<RaycastHit2D>();
 
     private readonly List<WallRunSurface2D> wallRunSurfaces = new List<WallRunSurface2D>();
     private WallRunSurface2D wallRunSurface;
@@ -173,6 +175,7 @@ public class PlayerController2D : MonoBehaviour
     private void FixedUpdate()
     {
         float dt = Time.fixedDeltaTime;
+        bool dashMovedThisStep = IsDashing;
 
         // Allows live tuning in Play Mode
         RecalculateJumpPhysics();
@@ -210,6 +213,14 @@ public class PlayerController2D : MonoBehaviour
                 ApplyGravity();
                 ApplyCornerCorrection(dt);
             }
+        }
+
+        dashMovedThisStep |= IsDashing;
+        if (dashMovedThisStep && DashWillEnterNoDashZone(dt))
+        {
+            EndDash(false);
+            rb.linearVelocity = Vector2.zero;
+            lastDashPressedTime = float.NegativeInfinity;
         }
 
         UpdateFlow(dt);
@@ -392,23 +403,26 @@ public class PlayerController2D : MonoBehaviour
             return;
         }
 
-        // Level at first, then a slow sink
+        Vector2 axis = wallRunSurface.RunAxis;
+        Vector2 up = new Vector2(-axis.y, axis.x);
+
+        // Follow the panel at first, then slowly sink relative to it
         float elapsed = Time.time - wallRunStartTime;
         float sink = Mathf.InverseLerp(profile.WallRunHoldTime, profile.WallRunDuration, elapsed);
-        float targetVy = -profile.WallRunMaxSinkSpeed * sink * sink;
+        float targetUpSpeed = -profile.WallRunMaxSinkSpeed * sink * sink;
 
         // Never slip out of the bottom of the panel, and lift up into it if caught low
-        float floor = wallRunSurface.Bounds.min.y;
-        float feet = col.bounds.min.y;
-        bool belowFloor = feet < floor + 0.05f;
+        Bounds playerBounds = col.bounds;
+        Vector2 feet = new Vector2(playerBounds.center.x, playerBounds.min.y);
+        float heightAboveFloor = wallRunSurface.DistanceAboveBottom(feet, up);
+        bool belowFloor = heightAboveFloor < 0.05f;
         if (belowFloor)
-            targetVy = Mathf.Max(targetVy, (floor - feet) * profile.WallRunVerticalDamping);
+            targetUpSpeed = Mathf.Max(targetUpSpeed, -heightAboveFloor * profile.WallRunVerticalDamping);
 
         Vector2 v = rb.linearVelocity;
-        float speed = Mathf.MoveTowards(Mathf.Abs(v.x), profile.WallRunSpeed, profile.WallRunAcceleration * dt);
-        v.x = speed * wallRunDirection;
-        v.y = Mathf.MoveTowards(v.y, targetVy, profile.WallRunVerticalDamping * (belowFloor ? 3f : 1f) * dt);
-        rb.linearVelocity = v;
+        float speed = Mathf.MoveTowards(Mathf.Abs(Vector2.Dot(v, axis)), profile.WallRunSpeed, profile.WallRunAcceleration * dt);
+        float upSpeed = Mathf.MoveTowards(Vector2.Dot(v, up), targetUpSpeed, profile.WallRunVerticalDamping * (belowFloor ? 3f : 1f) * dt);
+        rb.linearVelocity = axis * (speed * wallRunDirection) + up * upSpeed;
         FacingDirection = wallRunDirection;
     }
 
@@ -543,7 +557,16 @@ public class PlayerController2D : MonoBehaviour
     // Dash
     private void TryStartDash()
     {
-        if (Time.time - lastDashPressedTime > dashBufferTime || Time.time < nextDashTime)
+        if (Time.time - lastDashPressedTime > dashBufferTime)
+            return;
+
+        if (IsInNoDashZone())
+        {
+            lastDashPressedTime = float.NegativeInfinity;
+            return;
+        }
+
+        if (Time.time < nextDashTime)
             return;
         if (!IsGrounded && airDashesUsed >= profile.MaxAirDashes)
             return;
@@ -571,6 +594,43 @@ public class PlayerController2D : MonoBehaviour
         rb.linearVelocity = dashDirection * profile.DashSpeed;
         SetDashing(true);
         AddFlowChain();
+    }
+
+    private static bool IsNoDashZone(Collider2D collider)
+    {
+        return collider != null && collider.isTrigger
+            && collider.TryGetComponent(out NoDashZone2D zone) && zone.isActiveAndEnabled;
+    }
+
+    private bool IsInNoDashZone()
+    {
+        var filter = new ContactFilter2D { useTriggers = true };
+        col.Overlap(filter, dashZoneOverlaps);
+        foreach (Collider2D overlap in dashZoneOverlaps)
+        {
+            if (IsNoDashZone(overlap))
+                return true;
+        }
+        return false;
+    }
+
+    private bool DashWillEnterNoDashZone(float dt)
+    {
+        if (IsInNoDashZone())
+            return true;
+
+        Vector2 movement = rb.linearVelocity * dt;
+        if (movement.sqrMagnitude == 0f)
+            return false;
+
+        var filter = new ContactFilter2D { useTriggers = true };
+        col.Cast(movement.normalized, filter, dashZoneHits, movement.magnitude);
+        foreach (RaycastHit2D hit in dashZoneHits)
+        {
+            if (IsNoDashZone(hit.collider))
+                return true;
+        }
+        return false;
     }
 
     private void UpdateDash()
