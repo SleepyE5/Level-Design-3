@@ -36,11 +36,16 @@ If sprites show up pink or missing, LFS wasn't installed before cloning. Run `gi
 
 Level 1 and Level 3 start as empty starter scenes with the player, camera, UI, checkpoint, kill zone and exit already set up. Build your level in your own scene and leave those systems in place. All four scenes are already in the build list.
 
-## No-dash zones
+## Camera bounds
 
-Place `Assets/_Project/Prefabs/Level/NoDashZone.prefab` in the level and resize or rotate it over the area where dashing should be blocked. Its translucent red sprite marks the restricted area. Alternatively, add a trigger collider and `NoDashZone2D` component to the same level object.
+Place `Assets/_Project/Prefabs/Level/CameraBounds.prefab` in a level with an orthographic camera using `CameraFollow2D`. Resize its **Box Collider 2D** with **Edit Collider** or the **Size** fields to cover the area the camera may show. The cyan outline appears in the Scene view, not in the game. Keep the zone axis-aligned.
 
-The player cannot start a dash inside the zone, and an active dash stops at its boundary. Zones can overlap, be rotated, and be enabled or disabled during play. They do not prevent normal movement, jumping, or other abilities. Cover the full shortcut, including any route around the zone; this does not replace solid level boundaries or required gates.
+While the player is inside a zone, the camera follows toward a position constrained by that rectangle. Overlapping zones of equal **Priority** blend their limits as the player moves through them; overlap them generously for a longer transition. Higher-priority zones take precedence. Outside all zones, the camera follows normally.
+
+The camera favours smooth movement over strictly hiding everything outside the rectangles, so it may show outside them while blending or following. Adjust **Boundary Blend Distance** on the camera to change how far inside a zone the blending happens, and **Smooth Time** to change how quickly the camera follows. Check transitions in both directions in play mode.
+
+The rectangle must be at least as large as the camera view at your target screen sizes. If it is too small, the camera centers on that axis, the view extends beyond the rectangle, and a warning appears in the Console. Bounds do not hide objects that are already inside the visible area.
+
 
 ## Vine-breakable walls
 

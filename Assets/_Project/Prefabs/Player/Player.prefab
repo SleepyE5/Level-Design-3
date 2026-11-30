@@ -173,7 +173,7 @@ MonoBehaviour:
   swingButton: 335
   grabBufferTime: 0.15
   minLength: 1.5
-  maxLength: 6
+  maxLength: 7
   pumpAcceleration: 14
   maxSwingSpeed: 16
   releaseBoost: 1.15
