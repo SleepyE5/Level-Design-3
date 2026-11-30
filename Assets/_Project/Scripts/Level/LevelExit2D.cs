@@ -27,11 +27,15 @@ public class LevelExit2D : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (triggered || other.attachedRigidbody == null || !other.attachedRigidbody.TryGetComponent(out PlayerController2D player))
+        {
             return;
+        }
 
         triggered = true;
         if (freezePlayer)
+        {
             player.InputEnabled = false;
+        }
 
         AudioManager.PlaySfx(completeSound);
         OnLevelCompleted?.Invoke();
@@ -44,10 +48,16 @@ public class LevelExit2D : MonoBehaviour
         yield return new WaitForSecondsRealtime(loadDelay);
 
         if (isFinalLevel)
+        {
             SceneLoader.LoadMainMenu();
+        }
         else if (!string.IsNullOrEmpty(nextSceneOverride))
+        {
             SceneLoader.Load(nextSceneOverride);
+        }
         else
+        {
             SceneLoader.LoadNextLevel();
+        }
     }
 }

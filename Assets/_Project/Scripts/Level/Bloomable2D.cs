@@ -20,7 +20,9 @@ public class Bloomable2D : MonoBehaviour
     private void Awake()
     {
         if (renderers == null || renderers.Length == 0)
+        {
             renderers = GetComponentsInChildren<SpriteRenderer>();
+        }
 
         SetColor(dormantColor);
         SetShown(false);
@@ -33,13 +35,17 @@ public class Bloomable2D : MonoBehaviour
     private void TryTouch(Rigidbody2D body)
     {
         if (bloomOnTouch && body != null && body.TryGetComponent(out PlayerController2D _))
+        {
             Bloom();
+        }
     }
 
     public void Bloom()
     {
         if (IsBloomed)
+        {
             return;
+        }
 
         IsBloomed = true;
         SetShown(true);
@@ -64,18 +70,24 @@ public class Bloomable2D : MonoBehaviour
         foreach (SpriteRenderer r in renderers)
         {
             if (r != null)
+            {
                 r.color = color;
+            }
         }
     }
 
     private void SetShown(bool shown)
     {
         if (showWhenBloomed == null)
+        {
             return;
+        }
         foreach (GameObject go in showWhenBloomed)
         {
             if (go != null)
+            {
                 go.SetActive(shown);
+            }
         }
     }
 }

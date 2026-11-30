@@ -48,7 +48,9 @@ public class PlayerAudio2D : MonoBehaviour
         player.OnWallRunStateChanged += HandleWallRunChanged;
         player.OnRespawned += HandleRespawned;
         if (swing != null)
+        {
             swing.OnSwingStateChanged += HandleSwingChanged;
+        }
     }
 
     private void OnDisable()
@@ -59,13 +61,17 @@ public class PlayerAudio2D : MonoBehaviour
         player.OnWallRunStateChanged -= HandleWallRunChanged;
         player.OnRespawned -= HandleRespawned;
         if (swing != null)
+        {
             swing.OnSwingStateChanged -= HandleSwingChanged;
+        }
     }
 
     private void Update()
     {
         if (footsteps == null || footsteps.Length == 0)
+        {
             return;
+        }
 
         bool running = player.IsGrounded && !player.IsDashing
             && Mathf.Abs(player.MoveInput.x) > 0.1f && Mathf.Abs(player.Velocity.x) > stepMinSpeed;
@@ -98,7 +104,9 @@ public class PlayerAudio2D : MonoBehaviour
     {
         float impact = Mathf.Abs(player.PreImpactVelocity.y);
         if (impact < landMinSpeed)
+        {
             return;
+        }
         Play(land, Mathf.Lerp(0.4f, 1f, Mathf.InverseLerp(landMinSpeed, landLoudSpeed, impact)));
         stepTimer = stepInterval;
     }
@@ -106,13 +114,17 @@ public class PlayerAudio2D : MonoBehaviour
     private void HandleDashChanged(bool dashing)
     {
         if (dashing)
+        {
             Play(dash);
+        }
     }
 
     private void HandleWallRunChanged(bool running)
     {
         if (running)
+        {
             Play(wallRunStart);
+        }
     }
 
     private void HandleSwingChanged(bool swinging) => Play(swinging ? swingGrab : swingRelease);

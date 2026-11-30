@@ -18,7 +18,9 @@ public class KillZone2D : MonoBehaviour
     {
         Rigidbody2D body = other.attachedRigidbody;
         if (body == null || !body.TryGetComponent(out PlayerController2D player))
+        {
             return false;
+        }
 
         if (CheckpointManager.Instance != null)
         {

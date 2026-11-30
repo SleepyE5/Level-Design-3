@@ -30,20 +30,27 @@ public class TimedHazard2D : MonoBehaviour
     private void Awake()
     {
         if (hazardCollider == null)
+        {
             hazardCollider = GetComponent<Collider2D>();
+        }
     }
 
     private void Update()
     {
         float progress = Mathf.Repeat(CycleClock.Time / Mathf.Max(0.01f, cycleDuration) + phaseOffset, 1f);
         bool active = progress < activeFraction;
+        // Start the warning in the cycle's final warning window.
         bool warning = !active && progress >= 1f - warningTime / Mathf.Max(0.01f, cycleDuration);
 
         if (active != IsActive || !initialized)
+        {
             SetActive(active);
+        }
 
         if (warningVisual != null && warningVisual.activeSelf != warning)
+        {
             warningVisual.SetActive(warning);
+        }
     }
 
     private void SetActive(bool active)
@@ -52,27 +59,41 @@ public class TimedHazard2D : MonoBehaviour
         initialized = true;
 
         if (hazardCollider != null)
+        {
             hazardCollider.enabled = active;
+        }
         if (activeVisual != null)
+        {
             activeVisual.SetActive(active);
+        }
         if (inactiveVisual != null)
+        {
             inactiveVisual.SetActive(!active);
+        }
 
         if (active)
+        {
             onActivated?.Invoke();
+        }
         else
+        {
             onDeactivated?.Invoke();
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (IsActive)
+        {
             KillZone2D.TryKill(other);
+        }
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (IsActive)
+        {
             KillZone2D.TryKill(collision.collider);
+        }
     }
 }

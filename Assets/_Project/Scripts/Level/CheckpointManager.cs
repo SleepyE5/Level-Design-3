@@ -36,14 +36,22 @@ public class CheckpointManager : MonoBehaviour
         Instance = this;
 
         if (player == null)
+        {
             player = FindFirstObjectByType<PlayerController2D>();
+        }
 
         if (levelStart != null)
+        {
             fallbackSpawn = levelStart.position;
+        }
         else if (player != null)
+        {
             fallbackSpawn = player.transform.position;
+        }
         else
+        {
             fallbackSpawn = transform.position;
+        }
     }
 
     // Find all resettable objects
@@ -52,20 +60,26 @@ public class CheckpointManager : MonoBehaviour
         foreach (MonoBehaviour behaviour in FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include, FindObjectsSortMode.None))
         {
             if (behaviour is IResettable resettable)
+            {
                 Register(resettable);
+            }
         }
     }
 
     private void OnDestroy()
     {
         if (Instance == this)
+        {
             Instance = null;
+        }
     }
 
     public void Register(IResettable resettable)
     {
         if (!resettables.Contains(resettable))
+        {
             resettables.Add(resettable);
+        }
     }
 
     public void Unregister(IResettable resettable) => resettables.Remove(resettable);
@@ -74,12 +88,18 @@ public class CheckpointManager : MonoBehaviour
     public void Activate(Checkpoint2D checkpoint)
     {
         if (checkpoint == ActiveCheckpoint)
+        {
             return;
+        }
         if (onlyMoveForward && ActiveCheckpoint != null && checkpoint.Order < ActiveCheckpoint.Order)
+        {
             return;
+        }
 
         if (ActiveCheckpoint != null)
+        {
             ActiveCheckpoint.SetVisualState(false);
+        }
 
         ActiveCheckpoint = checkpoint;
         checkpoint.SetVisualState(true);
@@ -91,17 +111,26 @@ public class CheckpointManager : MonoBehaviour
     {
         target = target != null ? target : player;
         if (target == null)
+        {
             return;
+        }
 
         if (restartCyclesOnRespawn)
+        {
             CycleClock.Restart();
+        }
 
         for (int i = resettables.Count - 1; i >= 0; i--)
         {
+            // Prune destroyed Unity objects before resetting the remaining level objects.
             if (resettables[i] is UnityEngine.Object obj && obj == null)
+            {
                 resettables.RemoveAt(i);
+            }
             else
+            {
                 resettables[i].ResetState();
+            }
         }
 
         Vector2 spawn = ActiveCheckpoint != null ? ActiveCheckpoint.SpawnPosition : fallbackSpawn;

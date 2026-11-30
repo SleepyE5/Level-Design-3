@@ -10,9 +10,13 @@ public class LevelSettings : MonoBehaviour
     private void Awake()
     {
         if (player == null)
+        {
             player = FindFirstObjectByType<PlayerController2D>();
+        }
 
         if (player != null && playerProfile != null)
+        {
             player.SetProfile(playerProfile);
+        }
     }
 }

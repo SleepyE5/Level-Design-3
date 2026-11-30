@@ -25,7 +25,9 @@ public class AudioManager : MonoBehaviour
             {
                 instance = FindAnyObjectByType<AudioManager>();
                 if (instance == null)
+                {
                     instance = new GameObject("AudioManager").AddComponent<AudioManager>();
+                }
             }
             return instance;
         }
@@ -75,14 +77,18 @@ public class AudioManager : MonoBehaviour
     public static void PlaySfx(AudioClip clip, float volume = 1f, float pitchVariation = 0f)
     {
         if (clip != null)
+        {
             Instance.PlayOn(Instance.NextVoice(), clip, volume, pitchVariation);
+        }
     }
 
     // Quieter the further it is from the camera
     public static void PlaySfxAt(AudioClip clip, Vector2 position, float volume = 1f, float pitchVariation = 0f, float audibleRange = 20f)
     {
         if (clip == null)
+        {
             return;
+        }
         Camera cam = Camera.main;
         if (cam != null)
         {
@@ -90,20 +96,26 @@ public class AudioManager : MonoBehaviour
             volume *= 1f - Mathf.Clamp01(distance / Mathf.Max(0.01f, audibleRange));
         }
         if (volume > 0.01f)
+        {
             PlaySfx(clip, volume, pitchVariation);
+        }
     }
 
     public static void PlayUi(AudioClip clip, float volume = 1f)
     {
         if (clip != null)
+        {
             Instance.PlayOn(Instance.uiSource, clip, volume, 0f);
+        }
     }
 
     public static void PlayMusic(AudioClip clip, float volume = 1f, float fadeTime = -1f)
     {
         AudioManager manager = Instance;
         if (fadeTime < 0f)
+        {
             fadeTime = manager.defaultMusicFade;
+        }
         if (clip == manager.CurrentMusic && manager.musicSources[manager.activeMusic].isPlaying)
         {
             manager.musicClipVolume = volume;
@@ -111,7 +123,9 @@ public class AudioManager : MonoBehaviour
             return;
         }
         if (manager.musicFade != null)
+        {
             manager.StopCoroutine(manager.musicFade);
+        }
         manager.musicFade = manager.StartCoroutine(manager.CrossFade(clip, volume, fadeTime));
     }
 
@@ -132,6 +146,7 @@ public class AudioManager : MonoBehaviour
 
     private IEnumerator CrossFade(AudioClip clip, float volume, float fadeTime)
     {
+        // Alternate sources so the current track can fade out while the next fades in.
         AudioSource from = musicSources[activeMusic];
         activeMusic = 1 - activeMusic;
         AudioSource to = musicSources[activeMusic];
@@ -140,7 +155,9 @@ public class AudioManager : MonoBehaviour
         to.clip = clip;
         to.volume = 0f;
         if (clip != null)
+        {
             to.Play();
+        }
 
         float startFrom = from.volume;
         float target = volume * GameSettings.MusicVolume;
@@ -161,6 +178,8 @@ public class AudioManager : MonoBehaviour
     private void HandleSettingsChanged()
     {
         if (musicFade == null && musicSources != null)
+        {
             musicSources[activeMusic].volume = musicClipVolume * GameSettings.MusicVolume;
+        }
     }
 }

@@ -45,7 +45,9 @@ public class Lift2D : MonoBehaviour, IResettable, IPlatformVelocity
         origin = rb.position;
 
         if (player == null)
+        {
             player = FindFirstObjectByType<PlayerController2D>();
+        }
     }
 
     private void FixedUpdate()
@@ -66,9 +68,13 @@ public class Lift2D : MonoBehaviour, IResettable, IPlatformVelocity
         rb.MovePosition(target);
 
         if (before < 1f && progress >= 1f)
+        {
             ReachedEnd(true);
+        }
         else if (before > 0f && progress <= 0f)
+        {
             ReachedEnd(false);
+        }
     }
 
     private int RiderDirection()
@@ -78,7 +84,9 @@ public class Lift2D : MonoBehaviour, IResettable, IPlatformVelocity
         {
             lastRideTime = Time.time;
             if (rideStartTime < 0f)
+            {
                 rideStartTime = Time.time;
+            }
             return Time.time - rideStartTime >= startDelay ? 1 : 0;
         }
 
@@ -97,9 +105,13 @@ public class Lift2D : MonoBehaviour, IResettable, IPlatformVelocity
         }
 
         if (top)
+        {
             onReachedTop?.Invoke();
+        }
         else
+        {
             onReachedBottom?.Invoke();
+        }
     }
 
     public void ResetState()

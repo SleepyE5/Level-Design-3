@@ -24,6 +24,8 @@ public static class CycleClock
     private static void HandleSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         if (mode == LoadSceneMode.Single)
+        {
             Restart();
+        }
     }
 }

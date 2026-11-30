@@ -11,11 +11,17 @@ public class PlaySound2D : MonoBehaviour
     public void Play()
     {
         if (clips == null || clips.Length == 0)
+        {
             return;
+        }
         AudioClip clip = clips[Random.Range(0, clips.Length)];
         if (useDistance)
+        {
             AudioManager.PlaySfxAt(clip, transform.position, volume, pitchVariation);
+        }
         else
+        {
             AudioManager.PlaySfx(clip, volume, pitchVariation);
+        }
     }
 }

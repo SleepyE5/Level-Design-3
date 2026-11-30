@@ -19,7 +19,9 @@ public class CraneSwingPlatform2DEditor : Editor
     {
         EditorApplication.update -= UpdatePreview;
         if (previewRoot != null)
+        {
             DestroyImmediate(previewRoot);
+        }
     }
 
     private void UpdatePreview()
@@ -27,7 +29,9 @@ public class CraneSwingPlatform2DEditor : Editor
         if (targets.Length != 1 || target == null || Application.isPlaying || EditorUtility.IsPersistent(target))
         {
             if (previewRoot != null)
+            {
                 previewRoot.SetActive(false);
+            }
             return;
         }
 
@@ -37,6 +41,7 @@ public class CraneSwingPlatform2DEditor : Editor
         SpriteRenderer pivot = serializedObject.FindProperty("pivotMarker").objectReferenceValue as SpriteRenderer;
         if (previewRoot == null)
         {
+            // Preview objects are temporary and must not be saved into the scene.
             previewRoot = new GameObject("Crane Preview") { hideFlags = HideFlags.HideAndDontSave };
             cablePreview = new GameObject("Cable").AddComponent<SpriteRenderer>();
             cablePreview.transform.SetParent(previewRoot.transform);
@@ -99,13 +104,17 @@ public class CraneSwingPlatform2DEditor : Editor
     {
         CraneSwingPlatform2D platform = (CraneSwingPlatform2D)target;
         if (Application.isPlaying || targets.Length != 1)
+        {
             return;
+        }
 
         Handles.color = new Color(1f, 0.75f, 0.2f);
         EditorGUI.BeginChangeCheck();
         Vector3 position = Handles.Slider(platform.PivotPosition, Vector3.up);
         if (!EditorGUI.EndChangeCheck())
+        {
             return;
+        }
 
         SerializedProperty length = serializedObject.FindProperty("ropeLength");
         length.floatValue = Mathf.Max(0.1f, position.y - platform.transform.position.y);

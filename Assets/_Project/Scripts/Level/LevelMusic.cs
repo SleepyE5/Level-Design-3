@@ -11,8 +11,12 @@ public class LevelMusic : MonoBehaviour
     private void Start()
     {
         if (music != null)
+        {
             AudioManager.PlayMusic(music, volume, fadeTime);
+        }
         else if (stopIfEmpty)
+        {
             AudioManager.StopMusic(fadeTime);
+        }
     }
 }

@@ -42,16 +42,21 @@ public class MovingPlatform2D : MonoBehaviour, IResettable, IPlatformVelocity
     {
         int count = waypoints != null ? waypoints.Length : 0;
         if (count < 2 || cycleDuration <= 0f)
+        {
             return origin + (count == 1 ? waypoints[0] : Vector2.zero);
+        }
 
         float progress = Mathf.Repeat(time / cycleDuration + phaseOffset, 1f);
         int segments = loop ? count : count - 1;
 
         if (!loop)
         {
+            // Fold the second half of the cycle back over the path for the return leg.
             progress *= 2f;
             if (progress > 1f)
+            {
                 progress = 2f - progress;
+            }
         }
 
         float scaled = progress * segments;
@@ -74,7 +79,9 @@ public class MovingPlatform2D : MonoBehaviour, IResettable, IPlatformVelocity
     private void OnDrawGizmos()
     {
         if (waypoints == null || waypoints.Length == 0)
+        {
             return;
+        }
 
         Vector2 basePos = Application.isPlaying ? origin : (Vector2)transform.position;
         Gizmos.color = new Color(0.25f, 1f, 0.6f);
@@ -83,9 +90,13 @@ public class MovingPlatform2D : MonoBehaviour, IResettable, IPlatformVelocity
             Vector2 point = basePos + waypoints[i];
             Gizmos.DrawWireSphere(point, 0.15f);
             if (i + 1 < waypoints.Length)
+            {
                 Gizmos.DrawLine(point, basePos + waypoints[i + 1]);
+            }
             else if (loop && waypoints.Length > 2)
+            {
                 Gizmos.DrawLine(point, basePos + waypoints[0]);
+            }
         }
     }
 }

@@ -24,7 +24,9 @@ public class CameraFollow2D : MonoBehaviour
     {
         cam = GetComponent<Camera>();
         if (cam != null && referenceSize <= 0f)
+        {
             referenceSize = cam.orthographicSize;
+        }
         FitToScreen();
     }
 
@@ -34,7 +36,9 @@ public class CameraFollow2D : MonoBehaviour
         {
             PlayerController2D player = FindFirstObjectByType<PlayerController2D>();
             if (player != null)
+            {
                 target = player.transform;
+            }
         }
 
         if (target != null)
@@ -48,7 +52,9 @@ public class CameraFollow2D : MonoBehaviour
     {
         FitToScreen();
         if (target == null)
+        {
             return;
+        }
 
         float direction = targetBody != null && Mathf.Abs(targetBody.linearVelocity.x) > 0.5f ? Mathf.Sign(targetBody.linearVelocity.x) : 0f;
         currentLookAhead = Mathf.Lerp(currentLookAhead, direction * lookAhead, lookAheadSmoothing * Time.deltaTime);
@@ -59,7 +65,10 @@ public class CameraFollow2D : MonoBehaviour
     private void FitToScreen()
     {
         if (cam == null || !cam.orthographic || Mathf.Approximately(cam.aspect, lastAspect))
+        {
             return;
+        }
+        // Keep the reference horizontal view visible on narrower screens.
         lastAspect = cam.aspect;
         cam.orthographicSize = cam.aspect < referenceAspect ? referenceSize * referenceAspect / cam.aspect : referenceSize;
     }
@@ -68,7 +77,9 @@ public class CameraFollow2D : MonoBehaviour
     public void SnapToTarget()
     {
         if (target == null)
+        {
             return;
+        }
         velocity = Vector3.zero;
         transform.position = GetTargetPosition();
     }

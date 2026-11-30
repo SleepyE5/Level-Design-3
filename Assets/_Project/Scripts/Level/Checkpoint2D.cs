@@ -33,19 +33,27 @@ public class Checkpoint2D : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (other.attachedRigidbody == null || !other.attachedRigidbody.TryGetComponent(out PlayerController2D _))
+        {
             return;
+        }
 
         if (CheckpointManager.Instance != null)
+        {
             CheckpointManager.Instance.Activate(this);
+        }
     }
 
     // Toggle active visuals
     public void SetVisualState(bool active)
     {
         if (activeVisual != null)
+        {
             activeVisual.SetActive(active);
+        }
         if (inactiveVisual != null)
+        {
             inactiveVisual.SetActive(!active);
+        }
         if (active)
         {
             AudioManager.PlaySfx(activateSound);

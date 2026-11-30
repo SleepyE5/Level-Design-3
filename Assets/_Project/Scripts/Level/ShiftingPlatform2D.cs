@@ -42,21 +42,29 @@ public class ShiftingPlatform2D : MonoBehaviour, IResettable, IPlatformVelocity
         origin = rb.position;
 
         if (player == null)
+        {
             player = FindFirstObjectByType<PlayerController2D>();
+        }
     }
 
     private void OnEnable()
     {
         if (player != null && shiftOn != ShiftTrigger.Beat)
+        {
             player.OnJumped += HandleJumped;
+        }
         if (shiftOn != ShiftTrigger.PlayerJump)
+        {
             SymphonyConductor.OnBeat += HandleBeat;
+        }
     }
 
     private void OnDisable()
     {
         if (player != null)
+        {
             player.OnJumped -= HandleJumped;
+        }
         SymphonyConductor.OnBeat -= HandleBeat;
     }
 
@@ -78,7 +86,9 @@ public class ShiftingPlatform2D : MonoBehaviour, IResettable, IPlatformVelocity
     public void Shift()
     {
         if (waypoints == null || waypoints.Length < 2)
+        {
             return;
+        }
 
         index = NextIndex();
         shiftFrom = rb.position;
@@ -91,7 +101,9 @@ public class ShiftingPlatform2D : MonoBehaviour, IResettable, IPlatformVelocity
     private int NextIndex()
     {
         if (loop)
+        {
             return (index + 1) % waypoints.Length;
+        }
 
         int next = index + direction;
         if (next < 0 || next >= waypoints.Length)
@@ -116,7 +128,9 @@ public class ShiftingPlatform2D : MonoBehaviour, IResettable, IPlatformVelocity
         rb.MovePosition(target);
 
         if (t >= 1f)
+        {
             shifting = false;
+        }
     }
 
     public void ResetState()
@@ -135,7 +149,9 @@ public class ShiftingPlatform2D : MonoBehaviour, IResettable, IPlatformVelocity
     private void OnDrawGizmos()
     {
         if (waypoints == null || waypoints.Length == 0)
+        {
             return;
+        }
 
         Vector2 basePos = Application.isPlaying ? origin : (Vector2)transform.position;
         Gizmos.color = new Color(1f, 0.75f, 0.2f);
@@ -144,9 +160,13 @@ public class ShiftingPlatform2D : MonoBehaviour, IResettable, IPlatformVelocity
             Vector2 point = basePos + waypoints[i];
             Gizmos.DrawWireCube(point, new Vector3(0.3f, 0.3f, 0f));
             if (i + 1 < waypoints.Length)
+            {
                 Gizmos.DrawLine(point, basePos + waypoints[i + 1]);
+            }
             else if (loop && waypoints.Length > 2)
+            {
                 Gizmos.DrawLine(point, basePos + waypoints[0]);
+            }
         }
     }
 }

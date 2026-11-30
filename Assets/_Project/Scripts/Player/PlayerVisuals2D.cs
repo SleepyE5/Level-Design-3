@@ -21,9 +21,13 @@ public class PlayerVisuals2D : MonoBehaviour
     private void Awake()
     {
         if (player == null)
+        {
             player = GetComponentInParent<PlayerController2D>();
+        }
         if (sprite != null)
+        {
             baseScale = sprite.transform.localScale;
+        }
     }
 
     private void OnEnable()
@@ -45,7 +49,9 @@ public class PlayerVisuals2D : MonoBehaviour
     private void LateUpdate()
     {
         if (sprite == null)
+        {
             return;
+        }
 
         sprite.flipX = player.FacingDirection < 0;
 
@@ -75,6 +81,8 @@ public class PlayerVisuals2D : MonoBehaviour
     private void SetScale(Vector2 scale)
     {
         if (sprite != null)
+        {
             sprite.transform.localScale = new Vector3(baseScale.x * scale.x, baseScale.y * scale.y, baseScale.z);
+        }
     }
 }

@@ -32,12 +32,15 @@ public class VineBreakableWall2D : MonoBehaviour, IResettable
         if (IsBroken || collision.rigidbody == null
             || !collision.rigidbody.TryGetComponent(out PlayerController2D player)
             || !player.IsSwinging)
+        {
             return;
+        }
 
         Vector2 impactVelocity = player.PreImpactVelocity;
         bool strongImpact = false;
         for (int i = 0; i < collision.contactCount; i++)
         {
+            // Project velocity onto the contact normal so sideways swing speed cannot break the wall.
             if (Mathf.Abs(Vector2.Dot(impactVelocity, collision.GetContact(i).normal)) >= minImpactSpeed)
             {
                 strongImpact = true;
@@ -46,7 +49,9 @@ public class VineBreakableWall2D : MonoBehaviour, IResettable
         }
 
         if (!strongImpact)
+        {
             return;
+        }
 
         IsBroken = true;
         wallCollider.enabled = false;
@@ -54,10 +59,14 @@ public class VineBreakableWall2D : MonoBehaviour, IResettable
             wallRenderer.enabled = false;
 
         if (keepPlayerMomentum)
+        {
             player.Velocity = impactVelocity;
+        }
         player.AddFlowChain();
         if (breakEffectPrefab != null)
+        {
             Instantiate(breakEffectPrefab, transform.position, Quaternion.identity);
+        }
         AudioManager.PlaySfxAt(breakSound, transform.position, 1f, 0.08f);
         onBroken?.Invoke();
     }
@@ -65,7 +74,9 @@ public class VineBreakableWall2D : MonoBehaviour, IResettable
     public void ResetState()
     {
         if (!IsBroken)
+        {
             return;
+        }
 
         IsBroken = false;
         wallCollider.enabled = true;

@@ -52,7 +52,9 @@ public class ParkourCrate2D : MonoBehaviour, IResettable
         if (mode == CrateMode.Pushable)
         {
             if (rb == null)
+            {
                 rb = gameObject.AddComponent<Rigidbody2D>();
+            }
             rb.bodyType = RigidbodyType2D.Dynamic;
             rb.mass = pushMass;
             rb.freezeRotation = true;
@@ -69,18 +71,26 @@ public class ParkourCrate2D : MonoBehaviour, IResettable
     private void OnCollisionStay2D(Collision2D collision)
     {
         if (mode == CrateMode.Vaultable)
+        {
             HandleContact(collision);
+        }
     }
 
     private void HandleContact(Collision2D collision)
     {
         if (IsBroken || collision.rigidbody == null || !collision.rigidbody.TryGetComponent(out PlayerController2D player))
+        {
             return;
+        }
 
         if (mode == CrateMode.Breakable)
+        {
             TryBreak(player);
+        }
         else if (mode == CrateMode.Vaultable)
+        {
             TryVault(player);
+        }
     }
 
     // Break on dash impact
@@ -88,11 +98,15 @@ public class ParkourCrate2D : MonoBehaviour, IResettable
     {
         Vector2 impactVelocity = player.PreImpactVelocity;
         if (!player.IsDashing || impactVelocity.magnitude < minImpactSpeed)
+        {
             return;
+        }
 
         Break();
         if (keepPlayerMomentum)
+        {
             player.Velocity = impactVelocity;
+        }
         player.AddFlowChain();
     }
 
@@ -100,18 +114,26 @@ public class ParkourCrate2D : MonoBehaviour, IResettable
     private void TryVault(PlayerController2D player)
     {
         if (!player.IsGrounded || player.IsDashing)
+        {
             return;
+        }
         if (Time.time - lastVaultTime < vaultCooldown)
+        {
             return;
+        }
 
         Vector2 v = player.PreImpactVelocity;
         float towardCrate = Mathf.Sign(col.bounds.center.x - player.transform.position.x);
         if (Mathf.Abs(v.x) < vaultMinSpeed || Mathf.Sign(v.x) != towardCrate)
+        {
             return;
+        }
 
         float rise = col.bounds.max.y - player.FeetY;
         if (rise <= 0f || rise > vaultMaxHeight)
+        {
             return;
+        }
 
         lastVaultTime = Time.time;
         player.Vault(rise + vaultClearance);
@@ -120,13 +142,17 @@ public class ParkourCrate2D : MonoBehaviour, IResettable
     public void Break()
     {
         if (IsBroken)
+        {
             return;
+        }
 
         IsBroken = true;
         SetPresent(false);
 
         if (breakEffectPrefab != null)
+        {
             Instantiate(breakEffectPrefab, transform.position, Quaternion.identity);
+        }
         AudioManager.PlaySfxAt(breakSound, transform.position, 1f, 0.08f);
         onBroken?.Invoke();
     }
@@ -152,7 +178,9 @@ public class ParkourCrate2D : MonoBehaviour, IResettable
     {
         col.enabled = present;
         if (rb != null)
+        {
             rb.simulated = present;
+        }
         foreach (Renderer r in renderers)
             r.enabled = present;
     }

@@ -32,41 +32,57 @@ public class BeatPlatform2D : MonoBehaviour
         col = GetComponent<Collider2D>();
         bloomable = GetComponent<Bloomable2D>();
         if (pulseTarget != null)
+        {
             baseScale = pulseTarget.localScale;
+        }
         if (player == null)
+        {
             player = FindFirstObjectByType<PlayerController2D>();
+        }
     }
 
     private void OnEnable()
     {
         if (player != null)
+        {
             player.OnLanded += HandleLanded;
+        }
     }
 
     private void OnDisable()
     {
         if (player != null)
+        {
             player.OnLanded -= HandleLanded;
+        }
     }
 
     private void HandleLanded()
     {
         if (player.GroundCollider == col)
+        {
             PlayBeat();
+        }
     }
 
     public void PlayBeat()
     {
         if (Time.time - lastBeatTime < retriggerCooldown)
+        {
             return;
+        }
 
         lastBeatTime = Time.time;
         SymphonyConductor.Instance.PlayNote(note, clipOverride, volume);
 
         if (pulseTarget != null)
+        {
             pulseTarget.localScale = new Vector3(baseScale.x * pulseScale.x, baseScale.y * pulseScale.y, baseScale.z);
+        }
         if (bloomable != null)
+        {
             bloomable.Bloom();
+        }
 
         onBeat?.Invoke();
     }
@@ -74,6 +90,8 @@ public class BeatPlatform2D : MonoBehaviour
     private void LateUpdate()
     {
         if (pulseTarget != null)
+        {
             pulseTarget.localScale = Vector3.Lerp(pulseTarget.localScale, baseScale, 1f - Mathf.Exp(-pulseReturnSpeed * Time.deltaTime));
+        }
     }
 }

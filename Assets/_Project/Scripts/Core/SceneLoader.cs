@@ -29,7 +29,9 @@ public class SceneLoader : MonoBehaviour
     private static void HandleSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         if (mode != LoadSceneMode.Single)
+        {
             return;
+        }
 
         // Reset pause state on every scene load
         Time.timeScale = 1f;
@@ -66,7 +68,9 @@ public class SceneLoader : MonoBehaviour
     public static void Load(int buildIndex)
     {
         if (IsLoading)
+        {
             return;
+        }
         if (buildIndex < 0 || buildIndex >= SceneManager.sceneCountInBuildSettings)
         {
             Debug.LogError($"Build index {buildIndex} is not in Build Settings.");
@@ -78,9 +82,13 @@ public class SceneLoader : MonoBehaviour
         AudioListener.pause = false;
 
         if (instance != null && instance.fadeGroup != null)
+        {
             instance.StartCoroutine(instance.FadeAndLoad(buildIndex));
+        }
         else
+        {
             SceneManager.LoadScene(buildIndex);
+        }
     }
 
     public static void ReloadCurrentScene() => Load(SceneManager.GetActiveScene().buildIndex);
@@ -92,9 +100,13 @@ public class SceneLoader : MonoBehaviour
     {
         int next = SceneManager.GetActiveScene().buildIndex + 1;
         if (next < SceneManager.sceneCountInBuildSettings)
+        {
             Load(next);
+        }
         else
+        {
             LoadMainMenu();
+        }
     }
 
     public static void QuitGame()
@@ -112,7 +124,9 @@ public class SceneLoader : MonoBehaviour
         {
             string path = SceneUtility.GetScenePathByBuildIndex(i);
             if (System.IO.Path.GetFileNameWithoutExtension(path) == sceneName)
+            {
                 return i;
+            }
         }
         return -1;
     }
@@ -144,7 +158,9 @@ public class SceneLoader : MonoBehaviour
     private void SetFade(float alpha)
     {
         if (fadeGroup == null)
+        {
             return;
+        }
         fadeGroup.alpha = alpha;
         fadeGroup.blocksRaycasts = alpha > 0.01f;
     }

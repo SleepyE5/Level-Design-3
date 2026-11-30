@@ -112,14 +112,18 @@ public static class GameSettings
     {
         Load();
         if (PlayerPrefs.HasKey(FullscreenKey))
+        {
             Screen.fullScreen = PlayerPrefs.GetInt(FullscreenKey) == 1;
+        }
         AudioListener.volume = masterVolume;
     }
 
     private static void Load()
     {
         if (loaded)
+        {
             return;
+        }
         loaded = true;
 
         masterVolume = PlayerPrefs.GetFloat(MasterKey, 1f);
@@ -130,7 +134,9 @@ public static class GameSettings
         {
             string key = BindingPrefix + action;
             if (PlayerPrefs.HasKey(key))
+            {
                 bindings[action] = (KeyCode)PlayerPrefs.GetInt(key);
+            }
         }
     }
 

@@ -48,9 +48,13 @@ public class SymphonyConductor : MonoBehaviour
         get
         {
             if (instance == null)
+            {
                 instance = FindFirstObjectByType<SymphonyConductor>();
+            }
             if (instance == null)
+            {
                 instance = new GameObject("SymphonyConductor").AddComponent<SymphonyConductor>();
+            }
             return instance;
         }
     }
@@ -76,32 +80,45 @@ public class SymphonyConductor : MonoBehaviour
         noteSource.playOnAwake = false;
 
         if (layers == null)
+        {
             return;
+        }
+        // Start all stems together so fading in later layers keeps them in sync.
         foreach (MusicLayer layer in layers)
         {
             if (layer.Source == null)
+            {
                 continue;
+            }
             layer.Source.loop = true;
             layer.Source.volume = 0f;
             if (layer.Source.clip != null && !layer.Source.isPlaying)
+            {
                 layer.Source.Play();
+            }
         }
     }
 
     private void OnDestroy()
     {
         if (instance == this)
+        {
             instance = null;
+        }
     }
 
     private void Update()
     {
         if (layers == null)
+        {
             return;
+        }
         foreach (MusicLayer layer in layers)
         {
             if (layer.Source == null)
+            {
                 continue;
+            }
             float target = BloomCount >= layer.BloomsNeeded ? layer.Volume * GameSettings.MusicVolume : 0f;
             layer.Source.volume = Mathf.MoveTowards(layer.Source.volume, target, layerFadeSpeed * Time.unscaledDeltaTime);
         }
@@ -111,9 +128,13 @@ public class SymphonyConductor : MonoBehaviour
     {
         AudioClip clip = clipOverride;
         if (clip == null && noteClips != null && noteClips.Length > 0)
+        {
             clip = noteClips[Mod(note, noteClips.Length)];
+        }
         if (clip == null)
+        {
             clip = GetTone(note);
+        }
 
         noteSource.PlayOneShot(clip, noteVolume * volumeScale * GameSettings.SfxVolume);
         OnBeat?.Invoke(note);
@@ -129,7 +150,9 @@ public class SymphonyConductor : MonoBehaviour
     private AudioClip GetTone(int note)
     {
         if (toneCache.TryGetValue(note, out AudioClip cached))
+        {
             return cached;
+        }
 
         int steps = Mathf.Max(1, scale.Length);
         int octave = Mathf.FloorToInt(note / (float)steps);
@@ -138,7 +161,7 @@ public class SymphonyConductor : MonoBehaviour
 
         const int sampleRate = 44100;
         int length = Mathf.Max(1, Mathf.RoundToInt(toneLength * sampleRate));
-        var data = new float[length];
+        float[] data = new float[length];
         for (int i = 0; i < length; i++)
         {
             float t = i / (float)sampleRate;

@@ -67,7 +67,9 @@ public class VineSwing2D : MonoBehaviour
         joint.enableCollision = true;
 
         if (vineRenderer != null)
+        {
             vineRenderer.enabled = false;
+        }
     }
 
     private void OnEnable() => player.OnRespawned += HandleRespawned;
@@ -87,17 +89,23 @@ public class VineSwing2D : MonoBehaviour
         {
             held = false;
             if (IsSwinging && !unlocked)
+            {
                 Release(false);
+            }
             return;
         }
 
         KeyCode swing = GameSettings.GetKey(BindableAction.Swing, swingKey);
         held = Input.GetKey(swing) || Input.GetKey(swingButton);
         if (Input.GetKeyDown(swing) || Input.GetKeyDown(swingButton))
+        {
             lastPressTime = Time.time;
+        }
 
         if (IsSwinging && !held)
+        {
             Release(true);
+        }
     }
 
     private void FixedUpdate()
@@ -111,7 +119,9 @@ public class VineSwing2D : MonoBehaviour
         if (!IsSwinging)
         {
             if (held && Time.time - lastPressTime <= grabBufferTime && !player.IsGrounded)
+            {
                 TryGrab();
+            }
             return;
         }
 
@@ -141,7 +151,9 @@ public class VineSwing2D : MonoBehaviour
         foreach (VineAnchor2D candidate in VineAnchor2D.Active)
         {
             if (candidate.Position.y <= hand.y)
+            {
                 continue;
+            }
             float distance = Vector2.Distance(hand, candidate.Position);
             if (distance <= Mathf.Min(candidate.Range, maxLength) && distance < bestDistance
                 && SegmentClear(candidate.Position, hand))
@@ -152,7 +164,9 @@ public class VineSwing2D : MonoBehaviour
         }
 
         if (best == null)
+        {
             return;
+        }
 
         anchor = best;
         lastPressTime = float.NegativeInfinity;
@@ -177,22 +191,30 @@ public class VineSwing2D : MonoBehaviour
 
         float input = player.MoveInput.x;
         if (Mathf.Abs(input) > 0.25f)
+        {
             rb.linearVelocity += tangent * (Mathf.Sign(input) * pumpAcceleration * dt);
+        }
 
         if (rb.linearVelocity.magnitude > maxSwingSpeed)
+        {
             rb.linearVelocity = rb.linearVelocity.normalized * maxSwingSpeed;
+        }
     }
 
     private void Release(bool fling)
     {
         if (!player.IsSwinging && anchor == null)
+        {
             return;
+        }
 
         joint.enabled = false;
         anchor = null;
         wrapPoints.Clear();
         if (vineRenderer != null)
+        {
             vineRenderer.enabled = false;
+        }
         foreach (SpriteRenderer segment in vineSegments)
             segment.enabled = false;
 
@@ -213,15 +235,19 @@ public class VineSwing2D : MonoBehaviour
     {
         Vector2 delta = to - from;
         if (delta.sqrMagnitude < 0.000001f)
+        {
             return true;
+        }
 
-        var filter = new ContactFilter2D { useTriggers = false };
+        ContactFilter2D filter = new ContactFilter2D { useTriggers = false };
         filter.SetLayerMask(obstacleLayers);
         Physics2D.Raycast(from, delta.normalized, filter, rayHits, delta.magnitude);
         foreach (RaycastHit2D hit in rayHits)
         {
             if (hit.collider != null && hit.collider.attachedRigidbody != rb)
+            {
                 return false;
+            }
         }
         return true;
     }
@@ -252,13 +278,17 @@ public class VineSwing2D : MonoBehaviour
         {
             Vector2 beforeLast = wrapPoints.Count > 1 ? wrapPoints[wrapPoints.Count - 2].Position : anchor.Position;
             if (!SegmentClear(beforeLast, HandPosition))
+            {
                 break;
+            }
             wrapPoints.RemoveAt(wrapPoints.Count - 1);
         }
 
         Vector2 pivot = CurrentPivot;
         if (!SegmentClear(pivot, HandPosition) && !AddRouteAroundObstacles(pivot, HandPosition))
+        {
             return false;
+        }
 
         float usedLength = 0f;
         previous = anchor.Position;
@@ -270,7 +300,9 @@ public class VineSwing2D : MonoBehaviour
 
         float remaining = ropeLength - usedLength;
         if (remaining <= 0.05f)
+        {
             return false;
+        }
 
         joint.connectedAnchor = previous;
         joint.distance = remaining;
@@ -279,21 +311,23 @@ public class VineSwing2D : MonoBehaviour
 
     private bool AddRouteAroundObstacles(Vector2 start, Vector2 end)
     {
-        var filter = new ContactFilter2D { useTriggers = false };
+        ContactFilter2D filter = new ContactFilter2D { useTriggers = false };
         filter.SetLayerMask(obstacleLayers);
         Physics2D.OverlapCircle(anchor.Position, ropeLength + cornerClearance * 2f, filter, obstacles);
         candidates.Clear();
         foreach (Collider2D obstacle in obstacles)
         {
             if (obstacle.attachedRigidbody == rb)
+            {
                 continue;
+            }
             AddObstacleCorners(obstacle);
         }
 
         int count = candidates.Count + 2;
-        var distance = new float[count];
-        var previous = new int[count];
-        var visited = new bool[count];
+        float[] distance = new float[count];
+        int[] previous = new int[count];
+        bool[] visited = new bool[count];
         for (int i = 0; i < count; i++)
         {
             distance[i] = float.PositiveInfinity;
@@ -306,18 +340,26 @@ public class VineSwing2D : MonoBehaviour
             int current = -1;
             for (int i = 0; i < count; i++)
                 if (!visited[i] && (current < 0 || distance[i] < distance[current]))
+                {
                     current = i;
+                }
             if (current < 0 || float.IsPositiveInfinity(distance[current]))
+            {
                 return false;
+            }
             if (current == 1)
+            {
                 break;
+            }
 
             visited[current] = true;
             Vector2 from = RoutePosition(current, start, end);
             for (int next = 1; next < count; next++)
             {
                 if (visited[next] || next == current)
+                {
                     continue;
+                }
                 Vector2 to = RoutePosition(next, start, end);
                 float nextDistance = distance[current] + Vector2.Distance(from, to);
                 if (nextDistance < distance[next] && SegmentClear(from, to))
@@ -329,8 +371,11 @@ public class VineSwing2D : MonoBehaviour
         }
 
         if (previous[1] < 0)
+        {
             return false;
-        var route = new List<WrapPoint>();
+        }
+        // Route around visible corners along the shortest clear path.
+        List<WrapPoint> route = new List<WrapPoint>();
         for (int index = previous[1]; index > 1; index = previous[index])
             route.Add(candidates[index - 2]);
         route.Reverse();
@@ -376,13 +421,17 @@ public class VineSwing2D : MonoBehaviour
     private void LateUpdate()
     {
         if (vineRenderer == null)
+        {
             return;
+        }
 
         foreach (SpriteRenderer segment in vineSegments)
             segment.enabled = false;
         vineRenderer.enabled = false;
         if (!IsSwinging)
+        {
             return;
+        }
 
         Vector2 from = anchor.Position;
         for (int i = 0; i <= wrapPoints.Count; i++)
@@ -401,7 +450,9 @@ public class VineSwing2D : MonoBehaviour
     private SpriteRenderer GetVineSegment(int index)
     {
         if (index == 0)
+        {
             return vineRenderer;
+        }
         while (vineSegments.Count < index)
         {
             SpriteRenderer segment = Instantiate(vineRenderer, vineRenderer.transform.parent);

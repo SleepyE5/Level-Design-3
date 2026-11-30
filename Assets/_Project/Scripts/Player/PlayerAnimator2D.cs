@@ -72,10 +72,14 @@ public class PlayerAnimator2D : MonoBehaviour
     private void Awake()
     {
         if (player == null)
+        {
             player = GetComponentInParent<PlayerController2D>();
+        }
         if (animator != null)
+        {
             foreach (AnimatorControllerParameter p in animator.parameters)
                 animatorParams.Add(p.nameHash);
+        }
     }
 
     private void OnEnable()
@@ -102,19 +106,39 @@ public class PlayerAnimator2D : MonoBehaviour
         stateTime += Time.deltaTime;
 
         if (UseAnimator)
+        {
             UpdateAnimator();
+        }
         else
+        {
             UpdateFrames();
+        }
     }
 
     private State PickState()
     {
         Vector2 v = player.Velocity;
-        if (player.IsSwinging) return State.Swing;
-        if (player.IsDashing) return State.Dash;
-        if (player.IsWallRunning) return State.WallRun;
-        if (player.IsWallSliding) return State.WallSlide;
-        if (!player.IsGrounded) return v.y > 0f ? State.Jump : State.Fall;
+        // Check swing, dash, and wall states before the general airborne and grounded states.
+        if (player.IsSwinging)
+        {
+            return State.Swing;
+        }
+        if (player.IsDashing)
+        {
+            return State.Dash;
+        }
+        if (player.IsWallRunning)
+        {
+            return State.WallRun;
+        }
+        if (player.IsWallSliding)
+        {
+            return State.WallSlide;
+        }
+        if (!player.IsGrounded)
+        {
+            return v.y > 0f ? State.Jump : State.Fall;
+        }
         // Input check stops riding a moving platform from playing the run
         bool running = Mathf.Abs(player.MoveInput.x) > 0.1f && Mathf.Abs(v.x) > runThreshold;
         return running ? State.Run : State.Idle;
@@ -136,10 +160,14 @@ public class PlayerAnimator2D : MonoBehaviour
     private void UpdateFrames()
     {
         if (sprite == null)
+        {
             return;
+        }
         FrameClip clip = ClipFor(CurrentState);
         if (clip != null)
+        {
             sprite.sprite = clip.GetFrame(stateTime);
+        }
     }
 
     // Missing clips fall back to a close match, then to idle
@@ -162,7 +190,9 @@ public class PlayerAnimator2D : MonoBehaviour
     {
         foreach (FrameClip clip in clips)
             if (clip != null && clip.HasFrames)
+            {
                 return clip;
+            }
         return null;
     }
 
@@ -170,15 +200,35 @@ public class PlayerAnimator2D : MonoBehaviour
 
     private void HandleLanded() => SetTrigger(LandHash);
 
-    private void SetFloat(int hash, float value) { if (animatorParams.Contains(hash)) animator.SetFloat(hash, value); }
+    private void SetFloat(int hash, float value)
+    {
+        if (animatorParams.Contains(hash))
+        {
+            animator.SetFloat(hash, value);
+        }
+    }
 
-    private void SetInt(int hash, int value) { if (animatorParams.Contains(hash)) animator.SetInteger(hash, value); }
+    private void SetInt(int hash, int value)
+    {
+        if (animatorParams.Contains(hash))
+        {
+            animator.SetInteger(hash, value);
+        }
+    }
 
-    private void SetBool(int hash, bool value) { if (animatorParams.Contains(hash)) animator.SetBool(hash, value); }
+    private void SetBool(int hash, bool value)
+    {
+        if (animatorParams.Contains(hash))
+        {
+            animator.SetBool(hash, value);
+        }
+    }
 
     private void SetTrigger(int hash)
     {
         if (UseAnimator && animatorParams.Contains(hash))
+        {
             animator.SetTrigger(hash);
+        }
     }
 }

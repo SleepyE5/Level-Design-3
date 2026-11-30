@@ -5,7 +5,6 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-// Volume, fullscreen and key rebinding. Opened from the main menu and the pause menu.
 public class SettingsMenuUI : MonoBehaviour
 {
     [Serializable]
@@ -61,26 +60,46 @@ public class SettingsMenuUI : MonoBehaviour
     private void Wire()
     {
         if (wired)
+        {
             return;
+        }
         wired = true;
 
         if (masterSlider != null)
+        {
             masterSlider.onValueChanged.AddListener(v => GameSettings.MasterVolume = v);
+        }
         if (musicSlider != null)
+        {
             musicSlider.onValueChanged.AddListener(v => GameSettings.MusicVolume = v);
+        }
         if (sfxSlider != null)
+        {
             sfxSlider.onValueChanged.AddListener(v => GameSettings.SfxVolume = v);
+        }
         if (fullscreenToggle != null)
+        {
             fullscreenToggle.onValueChanged.AddListener(v => GameSettings.Fullscreen = v);
+        }
         if (resetButton != null)
+        {
             resetButton.onClick.AddListener(ResetToDefaults);
+        }
         if (backButton != null)
+        {
             backButton.onClick.AddListener(Close);
+        }
 
         if (rebinds != null)
+        {
             foreach (RebindRow row in rebinds)
+            {
                 if (row.Button != null)
+                {
                     row.Button.onClick.AddListener(() => StartRebind(row));
+                }
+            }
+        }
     }
 
     public void Open(Action closedCallback = null)
@@ -96,7 +115,9 @@ public class SettingsMenuUI : MonoBehaviour
     public void Close()
     {
         if (!IsOpen)
+        {
             return;
+        }
         CancelRebind();
         GameSettings.Save();
         IsOpen = false;
@@ -110,13 +131,17 @@ public class SettingsMenuUI : MonoBehaviour
     private void OnDisable()
     {
         if (IsOpen && !Panel.activeInHierarchy)
+        {
             IsOpen = false;
+        }
     }
 
     private void Update()
     {
         if (!IsOpen)
+        {
             return;
+        }
 
         if (reselectNextFrame != null)
         {
@@ -131,25 +156,41 @@ public class SettingsMenuUI : MonoBehaviour
         }
 
         if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.JoystickButton1))
+        {
             Close();
+        }
     }
 
     private void Refresh()
     {
         if (masterSlider != null)
+        {
             masterSlider.SetValueWithoutNotify(GameSettings.MasterVolume);
+        }
         if (musicSlider != null)
+        {
             musicSlider.SetValueWithoutNotify(GameSettings.MusicVolume);
+        }
         if (sfxSlider != null)
+        {
             sfxSlider.SetValueWithoutNotify(GameSettings.SfxVolume);
+        }
         if (fullscreenToggle != null)
+        {
             fullscreenToggle.SetIsOnWithoutNotify(GameSettings.Fullscreen);
+        }
 
         if (rebinds == null)
+        {
             return;
+        }
         foreach (RebindRow row in rebinds)
+        {
             if (row.Label != null)
+            {
                 row.Label.text = KeyName(GameSettings.GetKey(row.Action));
+            }
+        }
     }
 
     private void ResetToDefaults()
@@ -165,7 +206,9 @@ public class SettingsMenuUI : MonoBehaviour
         waitingRow = row;
         waitStartFrame = Time.frameCount;
         if (row.Label != null)
+        {
             row.Label.text = waitingText;
+        }
 
         // Stop Space/Enter from clicking the button again while we listen
         Select(null);
@@ -174,7 +217,9 @@ public class SettingsMenuUI : MonoBehaviour
     private void CancelRebind()
     {
         if (waitingRow == null)
+        {
             return;
+        }
         RebindRow row = waitingRow;
         waitingRow = null;
         Refresh();
@@ -183,8 +228,11 @@ public class SettingsMenuUI : MonoBehaviour
 
     private void ListenForKey()
     {
+        // Skip the opening frame so its key isn't captured as the new binding.
         if (Time.frameCount == waitStartFrame)
+        {
             return;
+        }
 
         if (Input.GetKeyDown(KeyCode.Escape))
         {
@@ -195,7 +243,9 @@ public class SettingsMenuUI : MonoBehaviour
         foreach (KeyCode key in KeyboardKeys())
         {
             if (!Input.GetKeyDown(key))
+            {
                 continue;
+            }
             GameSettings.SetKey(waitingRow.Action, key);
             CancelRebind();
             return;
@@ -211,7 +261,9 @@ public class SettingsMenuUI : MonoBehaviour
             {
                 string name = key.ToString();
                 if (key == KeyCode.None || key == KeyCode.Escape || name.StartsWith("Mouse") || name.StartsWith("Joystick"))
+                {
                     continue;
+                }
                 keys.Add(key);
             }
             keyboardKeys = keys.ToArray();
@@ -237,6 +289,8 @@ public class SettingsMenuUI : MonoBehaviour
     private static void Select(GameObject target)
     {
         if (EventSystem.current != null)
+        {
             EventSystem.current.SetSelectedGameObject(target);
+        }
     }
 }

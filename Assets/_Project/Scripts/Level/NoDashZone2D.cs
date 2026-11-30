@@ -12,7 +12,9 @@ public class NoDashZone2D : MonoBehaviour
     private void OnDrawGizmos()
     {
         if (!TryGetComponent(out BoxCollider2D box))
+        {
             return;
+        }
 
         Gizmos.color = new Color(1f, 0.25f, 0.2f, 0.8f);
         Gizmos.matrix = transform.localToWorldMatrix;

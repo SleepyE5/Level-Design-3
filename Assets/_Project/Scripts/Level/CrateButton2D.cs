@@ -35,13 +35,17 @@ public class CrateButton2D : MonoBehaviour, IResettable
     private void OnEnable()
     {
         if (CheckpointManager.Instance != null)
+        {
             CheckpointManager.Instance.Register(this);
+        }
     }
 
     private void Start()
     {
         if (CheckpointManager.Instance != null)
+        {
             CheckpointManager.Instance.Register(this);
+        }
     }
 
     private void FixedUpdate()
@@ -55,17 +59,24 @@ public class CrateButton2D : MonoBehaviour, IResettable
             foreach (Collider2D candidate in overlaps)
             {
                 if (candidate == null || !candidate.enabled || candidate.isTrigger)
+                {
                     continue;
+                }
 
                 Rigidbody2D body = candidate.attachedRigidbody;
                 if (body == null || !body.simulated)
+                {
                     continue;
+                }
                 ParkourCrate2D crate = candidate.GetComponentInParent<ParkourCrate2D>();
                 if (crate == null || !crate.isActiveAndEnabled || crate.IsBroken || crate.Mode != CrateMode.Pushable)
+                {
                     continue;
+                }
 
                 Bounds crateBounds = candidate.bounds;
                 float bottomDelta = crateBounds.min.y - buttonBounds.min.y;
+                // A press counts only when a crate sits at floor height and overlaps horizontally.
                 if (Mathf.Abs(bottomDelta) <= heightTolerance &&
                     crateBounds.max.x > buttonBounds.min.x &&
                     crateBounds.min.x < buttonBounds.max.x)
@@ -94,25 +105,35 @@ public class CrateButton2D : MonoBehaviour, IResettable
     private void OnDestroy()
     {
         if (CheckpointManager.Instance != null)
+        {
             CheckpointManager.Instance.Unregister(this);
+        }
     }
 
     private void SetPressed(bool pressed)
     {
         if (IsPressed == pressed)
+        {
             return;
+        }
 
         IsPressed = pressed;
         UpdateIndicator();
         if (pressed)
+        {
             onPressed?.Invoke();
+        }
         else
+        {
             onReleased?.Invoke();
+        }
     }
 
     private void UpdateIndicator()
     {
         if (indicator != null)
+        {
             indicator.color = IsPressed ? pressedColor : releasedColor;
+        }
     }
 }

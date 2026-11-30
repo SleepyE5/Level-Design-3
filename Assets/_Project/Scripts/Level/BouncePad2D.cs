@@ -32,13 +32,19 @@ public class BouncePad2D : MonoBehaviour
     private void TryBounce(Rigidbody2D body)
     {
         if (body == null || body.bodyType != RigidbodyType2D.Dynamic)
+        {
             return;
+        }
         if (Time.time - lastBounceTime < retriggerCooldown)
+        {
             return;
+        }
 
         bool isPlayer = body.TryGetComponent(out PlayerController2D player);
         if (!isPlayer && !launchOtherRigidbodies)
+        {
             return;
+        }
 
         Vector2 up = transform.up;
         Vector2 current = isPlayer ? player.Velocity : body.linearVelocity;
@@ -46,9 +52,13 @@ public class BouncePad2D : MonoBehaviour
         Vector2 launch = up * launchSpeed + tangent * keepTangentialVelocity;
 
         if (isPlayer)
+        {
             player.Launch(launch, controlLockTime);
+        }
         else
+        {
             body.linearVelocity = launch;
+        }
 
         lastBounceTime = Time.time;
         AudioManager.PlaySfxAt(bounceSound, transform.position, 1f, 0.05f);

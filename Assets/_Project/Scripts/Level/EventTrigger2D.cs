@@ -53,53 +53,75 @@ public class EventTrigger2D : MonoBehaviour, IResettable
     private void Update()
     {
         if (activation != Activation.OnInteract || playerInside == null || !CanFire())
+        {
             return;
+        }
         if (Input.GetKeyDown(interactKey) || Input.GetKeyDown(interactButton))
+        {
             Fire();
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (!TryGetPlayer(other, out PlayerController2D player))
+        {
             return;
+        }
         playerInside = player;
         onPlayerEnter?.Invoke();
 
         if (activation == Activation.OnEnter)
         {
             if (CanFire())
+            {
                 Fire();
+            }
         }
         else if (CanFire() && ScreenMessageUI.Instance != null)
+        {
             ScreenMessageUI.Instance.ShowPrompt(interactPrompt, this);
+        }
     }
 
     private void OnTriggerExit2D(Collider2D other)
     {
         if (!TryGetPlayer(other, out PlayerController2D player) || player != playerInside)
+        {
             return;
+        }
         playerInside = null;
         onPlayerExit?.Invoke();
         if (ScreenMessageUI.Instance != null)
+        {
             ScreenMessageUI.Instance.HidePrompt(this);
+        }
     }
 
     public void Fire()
     {
         if (!CanFire())
+        {
             return;
+        }
         used = true;
         if (ScreenMessageUI.Instance != null)
+        {
             ScreenMessageUI.Instance.HidePrompt(this);
+        }
         running = StartCoroutine(Run());
     }
 
     public void ResetState()
     {
         if (!resetOnRespawn)
+        {
             return;
+        }
         if (running != null)
+        {
             StopCoroutine(running);
+        }
         running = null;
         used = false;
         playerInside = null;
@@ -111,17 +133,24 @@ public class EventTrigger2D : MonoBehaviour, IResettable
     private void Unfreeze()
     {
         if (frozenPlayer != null)
+        {
+            // Restore the captured player's input even if they leave the trigger before the text ends.
             frozenPlayer.InputEnabled = true;
+        }
         frozenPlayer = null;
     }
 
     private static void SetActive(GameObject[] objects, bool active)
     {
         if (objects == null)
+        {
             return;
+        }
         foreach (GameObject obj in objects)
             if (obj != null)
+            {
                 obj.SetActive(active);
+            }
     }
 
     private bool CanFire() => !(triggerOnce && used) && running == null;
@@ -129,13 +158,17 @@ public class EventTrigger2D : MonoBehaviour, IResettable
     private IEnumerator Run()
     {
         if (delay > 0f)
+        {
             yield return new WaitForSeconds(delay);
+        }
 
         SetActive(enableObjects, true);
         SetActive(disableObjects, false);
 
         if (sound != null)
+        {
             AudioManager.PlaySfx(sound, soundVolume);
+        }
 
         onTriggered?.Invoke();
 
@@ -160,7 +193,9 @@ public class EventTrigger2D : MonoBehaviour, IResettable
 
         // Re-show the prompt for repeatable interact triggers
         if (activation == Activation.OnInteract && playerInside != null && CanFire() && ScreenMessageUI.Instance != null)
+        {
             ScreenMessageUI.Instance.ShowPrompt(interactPrompt, this);
+        }
     }
 
     private static bool TryGetPlayer(Collider2D other, out PlayerController2D player)
@@ -172,7 +207,9 @@ public class EventTrigger2D : MonoBehaviour, IResettable
     private void OnDrawGizmos()
     {
         if (!TryGetComponent(out BoxCollider2D box))
+        {
             return;
+        }
         Gizmos.color = new Color(1f, 0.85f, 0.2f, 0.5f);
         Gizmos.matrix = transform.localToWorldMatrix;
         Gizmos.DrawWireCube(box.offset, box.size);

@@ -46,13 +46,17 @@ public class WallRunSurface2D : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (other.attachedRigidbody != null && other.attachedRigidbody.TryGetComponent(out PlayerController2D player))
+        {
             player.EnterWallRunSurface(this);
+        }
     }
 
     private void OnTriggerExit2D(Collider2D other)
     {
         if (other.attachedRigidbody != null && other.attachedRigidbody.TryGetComponent(out PlayerController2D player))
+        {
             player.ExitWallRunSurface(this);
+        }
     }
 
     public void NotifyWallRunStarted() => onWallRunStarted?.Invoke();
@@ -60,7 +64,9 @@ public class WallRunSurface2D : MonoBehaviour
     private void OnDrawGizmos()
     {
         if (!TryGetComponent(out BoxCollider2D box))
+        {
             return;
+        }
 
         Gizmos.color = new Color(0.3f, 0.8f, 1f, 0.6f);
         Gizmos.matrix = transform.localToWorldMatrix;

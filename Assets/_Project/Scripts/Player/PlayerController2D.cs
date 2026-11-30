@@ -116,11 +116,15 @@ public class PlayerController2D : MonoBehaviour
 
         // Stops sticking to walls
         if (col.sharedMaterial == null)
+        {
             col.sharedMaterial = new PhysicsMaterial2D("PlayerNoFriction") { friction = 0f, bounciness = 0f };
+        }
 
         // Fallback to defaults
         if (profile == null)
+        {
             profile = ScriptableObject.CreateInstance<PlayerMovementProfile>();
+        }
 
         RecalculateJumpPhysics();
     }
@@ -130,7 +134,9 @@ public class PlayerController2D : MonoBehaviour
     public void SetProfile(PlayerMovementProfile newProfile)
     {
         if (newProfile == null)
+        {
             return;
+        }
         profile = newProfile;
         RecalculateJumpPhysics();
     }
@@ -147,7 +153,9 @@ public class PlayerController2D : MonoBehaviour
     private void Update()
     {
         if (Time.timeScale <= 0f)
+        {
             return;
+        }
 
         if (!InputEnabled)
         {
@@ -164,12 +172,18 @@ public class PlayerController2D : MonoBehaviour
         jumpHeld = Input.GetKey(jump) || Input.GetKey(jumpButton);
 
         if (Input.GetKeyDown(jump) || Input.GetKeyDown(jumpButton))
+        {
             lastJumpPressedTime = Time.time;
+        }
         if (Input.GetKeyDown(dash) || Input.GetKeyDown(dashButton))
+        {
             lastDashPressedTime = Time.time;
+        }
 
         if (spriteRenderer != null)
+        {
             spriteRenderer.flipX = FacingDirection < 0;
+        }
     }
 
     private void FixedUpdate()
@@ -233,14 +247,17 @@ public class PlayerController2D : MonoBehaviour
         bool wasGrounded = IsGrounded;
         Bounds b = col.bounds;
 
-        var groundCenter = new Vector2(b.center.x, b.min.y - groundCheckDepth * 0.5f);
-        var groundSize = new Vector2(b.size.x * 0.9f, groundCheckDepth);
+        Vector2 groundCenter = new Vector2(b.center.x, b.min.y - groundCheckDepth * 0.5f);
+        Vector2 groundSize = new Vector2(b.size.x * 0.9f, groundCheckDepth);
         Collider2D groundHit = Physics2D.OverlapBox(groundCenter, groundSize, 0f, groundLayers);
 
         groundPlatform = null;
         if (groundHit != null && groundHit.attachedRigidbody != null)
+        {
             groundHit.attachedRigidbody.TryGetComponent(out groundPlatform);
+        }
 
+        // Compare vertical speed to the platform, not world space.
         float relativeVy = rb.linearVelocity.y - PlatformVelocity.y;
         IsGrounded = groundHit != null && relativeVy <= 0.1f;
         GroundCollider = IsGrounded ? groundHit : null;
@@ -253,10 +270,12 @@ public class PlayerController2D : MonoBehaviour
             lastWallJumpSide = 0;
             isJumping = false;
             if (!wasGrounded)
+            {
                 OnLanded?.Invoke();
+            }
         }
 
-        var wallSize = new Vector2(wallCheckDistance, b.size.y * 0.7f);
+        Vector2 wallSize = new Vector2(wallCheckDistance, b.size.y * 0.7f);
         bool right = Physics2D.OverlapBox(new Vector2(b.max.x + wallCheckDistance * 0.5f, b.center.y), wallSize, 0f, climbableWallLayers);
         bool left = Physics2D.OverlapBox(new Vector2(b.min.x - wallCheckDistance * 0.5f, b.center.y), wallSize, 0f, climbableWallLayers);
         wallDirection = right ? 1 : left ? -1 : 0;
@@ -276,7 +295,9 @@ public class PlayerController2D : MonoBehaviour
         {
             float x = moveInput.x;
             if (Mathf.Abs(x) <= inputDeadZone)
+            {
                 return 0f;
+            }
             return Mathf.Sign(x) * Mathf.InverseLerp(inputDeadZone, 1f, Mathf.Abs(x));
         }
     }
@@ -289,7 +310,9 @@ public class PlayerController2D : MonoBehaviour
         // Control fades back in after a wall jump or launch instead of snapping on
         float control = controlLockDuration > 0f ? Mathf.Clamp01(1f - (inputLockUntil - Time.time) / controlLockDuration) : 1f;
         if (control <= 0f)
+        {
             return;
+        }
 
         float inputX = AnalogHorizontalInput;
         float inputDir = Mathf.Sign(inputX) * (inputX != 0f ? 1f : 0f);
@@ -303,25 +326,37 @@ public class PlayerController2D : MonoBehaviour
 
         float rate;
         if (inputDir != 0f && Mathf.Abs(relativeX) > maxSpeed && Mathf.Sign(relativeX) == inputDir)
+        {
             rate = profile.OverspeedDecay;
+        }
         else if (turning)
+        {
             rate = IsGrounded ? profile.TurnAcceleration : profile.AirTurnAcceleration;
+        }
         else if (inputX != 0f)
+        {
             rate = IsGrounded ? profile.GroundAcceleration : profile.AirAcceleration;
+        }
         else
+        {
             rate = IsGrounded ? profile.GroundDeceleration : profile.AirDeceleration;
+        }
 
         relativeX = Mathf.MoveTowards(relativeX, target, rate * control * dt);
         v.x = relativeX + platformX;
 
         // Stick to platforms moving down
         if (IsGrounded && !isJumping && PlatformVelocity.y < 0f)
+        {
             v.y = PlatformVelocity.y;
+        }
 
         rb.linearVelocity = v;
 
         if (inputDir != 0f)
+        {
             FacingDirection = (int)inputDir;
+        }
     }
 
     // Wall slide
@@ -330,9 +365,13 @@ public class PlayerController2D : MonoBehaviour
         IsWallSliding = false;
 
         if (IsGrounded || wallDirection == 0)
+        {
             return;
+        }
         if (HorizontalInput != wallDirection || Time.time < inputLockUntil)
+        {
             return;
+        }
 
         Vector2 v = rb.linearVelocity;
         if (v.y <= 0f)
@@ -350,7 +389,9 @@ public class PlayerController2D : MonoBehaviour
     public void EnterWallRunSurface(WallRunSurface2D surface)
     {
         if (!wallRunSurfaces.Contains(surface))
+        {
             wallRunSurfaces.Add(surface);
+        }
     }
 
     public void ExitWallRunSurface(WallRunSurface2D surface)
@@ -362,15 +403,21 @@ public class PlayerController2D : MonoBehaviour
     {
         wallRunSurfaces.RemoveAll(s => s == null);
         if (!profile.AllowWallRun || IsGrounded || wallRunSurfaces.Count == 0)
+        {
             return;
+        }
 
         WallRunSurface2D surface = wallRunSurfaces[wallRunSurfaces.Count - 1];
         if (surface == usedWallRunSurface)
+        {
             return;
+        }
 
         float vx = rb.linearVelocity.x;
         if (Mathf.Abs(vx) < profile.WallRunMinSpeed || HorizontalInput != Mathf.Sign(vx) || VerticalInput < 0f)
+        {
             return;
+        }
 
         wallRunSurface = surface;
         usedWallRunSurface = surface;
@@ -417,7 +464,9 @@ public class PlayerController2D : MonoBehaviour
         float heightAboveFloor = wallRunSurface.DistanceAboveBottom(feet, up);
         bool belowFloor = heightAboveFloor < 0.05f;
         if (belowFloor)
+        {
             targetUpSpeed = Mathf.Max(targetUpSpeed, -heightAboveFloor * profile.WallRunVerticalDamping);
+        }
 
         Vector2 v = rb.linearVelocity;
         float speed = Mathf.MoveTowards(Mathf.Abs(Vector2.Dot(v, axis)), profile.WallRunSpeed, profile.WallRunAcceleration * dt);
@@ -429,7 +478,9 @@ public class PlayerController2D : MonoBehaviour
     private void EndWallRun()
     {
         if (!IsWallRunning)
+        {
             return;
+        }
         wallRunSurface = null;
         SetWallRunning(false);
     }
@@ -445,12 +496,17 @@ public class PlayerController2D : MonoBehaviour
     private void HandleJump()
     {
         if (Time.time - lastJumpPressedTime > profile.JumpBufferTime)
+        {
             return;
+        }
 
         bool onWall = wallDirection != 0 || Time.time - lastWallTime <= profile.WallCoyoteTime;
         int wallSide = wallDirection != 0 ? wallDirection : lastWallDirection;
+        // Block consecutive jumps from the same wall.
         if (onWall && !profile.AllowRepeatWallJumps && wallSide == lastWallJumpSide)
+        {
             onWall = false;
+        }
         bool inCoyote = Time.time - lastGroundedTime <= profile.CoyoteTime;
 
         bool wallRunJump = IsWallRunning;
@@ -469,7 +525,9 @@ public class PlayerController2D : MonoBehaviour
             rb.linearVelocity = v;
 
             if (Mathf.Abs(v.x) >= profile.MaxRunSpeed * profile.FlowSpeedThreshold)
+            {
                 AddFlowChain();
+            }
             LastJumpKind = JumpKind.Ground;
         }
         else if (onWall)
@@ -510,17 +568,25 @@ public class PlayerController2D : MonoBehaviour
 
         float multiplier = 1f;
         if (v.y > 0f && isJumping && !jumpHeld)
+        {
             multiplier = profile.JumpCutGravityMultiplier;
+        }
         else if (IsNearApex && jumpHeld)
+        {
             multiplier = profile.ApexGravityMultiplier;
+        }
         else if (v.y < 0f)
+        {
             multiplier = profile.FallGravityMultiplier * (fastFalling ? profile.FastFallMultiplier : 1f);
+        }
 
         rb.gravityScale = baseGravityScale * multiplier;
 
         float maxFall = fastFalling ? profile.MaxFastFallSpeed : profile.MaxFallSpeed;
         if (v.y < -maxFall)
+        {
             rb.linearVelocity = new Vector2(v.x, -maxFall);
+        }
     }
 
     private bool IsNearApex => !IsGrounded && isJumping && Mathf.Abs(rb.linearVelocity.y) < profile.ApexThreshold;
@@ -530,16 +596,20 @@ public class PlayerController2D : MonoBehaviour
     {
         float vy = rb.linearVelocity.y;
         if (vy <= 0f || profile.CornerCorrection <= 0f)
+        {
             return;
+        }
 
         Bounds b = col.bounds;
         float reach = vy * dt + 0.02f;
-        var headSize = new Vector2(b.size.x * 0.95f, reach);
-        var headCenter = new Vector2(b.center.x, b.max.y + reach * 0.5f);
+        Vector2 headSize = new Vector2(b.size.x * 0.95f, reach);
+        Vector2 headCenter = new Vector2(b.center.x, b.max.y + reach * 0.5f);
 
         Collider2D hit = Physics2D.OverlapBox(headCenter, headSize, 0f, groundLayers);
         if (hit == null || hit.usedByEffector)
+        {
             return;
+        }
 
         for (float nudge = 0.05f; nudge <= profile.CornerCorrection + 0.001f; nudge += 0.05f)
         {
@@ -558,7 +628,9 @@ public class PlayerController2D : MonoBehaviour
     private void TryStartDash()
     {
         if (Time.time - lastDashPressedTime > dashBufferTime)
+        {
             return;
+        }
 
         if (IsInNoDashZone())
         {
@@ -567,19 +639,29 @@ public class PlayerController2D : MonoBehaviour
         }
 
         if (Time.time < nextDashTime)
+        {
             return;
+        }
         if (!IsGrounded && airDashesUsed >= profile.MaxAirDashes)
+        {
             return;
+        }
 
         Vector2 dir = new Vector2(HorizontalInput, VerticalInput);
         if (IsGrounded && dir.y < 0f)
+        {
             dir.y = 0f;
+        }
         if (dir == Vector2.zero)
+        {
             dir = new Vector2(FacingDirection, 0f);
+        }
 
         lastDashPressedTime = float.NegativeInfinity;
         if (!IsGrounded)
+        {
             airDashesUsed++;
+        }
         EndWallRun();
 
         dashDirection = dir.normalized;
@@ -588,7 +670,9 @@ public class PlayerController2D : MonoBehaviour
         isJumping = false;
 
         if (dashDirection.x != 0f)
+        {
             FacingDirection = (int)Mathf.Sign(dashDirection.x);
+        }
 
         rb.gravityScale = 0f;
         rb.linearVelocity = dashDirection * profile.DashSpeed;
@@ -604,12 +688,14 @@ public class PlayerController2D : MonoBehaviour
 
     private bool IsInNoDashZone()
     {
-        var filter = new ContactFilter2D { useTriggers = true };
+        ContactFilter2D filter = new ContactFilter2D { useTriggers = true };
         col.Overlap(filter, dashZoneOverlaps);
         foreach (Collider2D overlap in dashZoneOverlaps)
         {
             if (IsNoDashZone(overlap))
+            {
                 return true;
+            }
         }
         return false;
     }
@@ -617,18 +703,24 @@ public class PlayerController2D : MonoBehaviour
     private bool DashWillEnterNoDashZone(float dt)
     {
         if (IsInNoDashZone())
+        {
             return true;
+        }
 
         Vector2 movement = rb.linearVelocity * dt;
         if (movement.sqrMagnitude == 0f)
+        {
             return false;
+        }
 
-        var filter = new ContactFilter2D { useTriggers = true };
+        ContactFilter2D filter = new ContactFilter2D { useTriggers = true };
         col.Cast(movement.normalized, filter, dashZoneHits, movement.magnitude);
         foreach (RaycastHit2D hit in dashZoneHits)
         {
             if (IsNoDashZone(hit.collider))
+            {
                 return true;
+            }
         }
         return false;
     }
@@ -639,16 +731,22 @@ public class PlayerController2D : MonoBehaviour
         rb.linearVelocity = dashDirection * profile.DashSpeed;
 
         if (Time.time >= dashEndTime)
+        {
             EndDash(true);
+        }
     }
 
     private void EndDash(bool keepMomentum)
     {
         if (!IsDashing)
+        {
             return;
+        }
 
         if (keepMomentum)
+        {
             rb.linearVelocity = dashDirection * (profile.DashSpeed * profile.DashEndSpeedMultiplier);
+        }
 
         rb.gravityScale = baseGravityScale;
         SetDashing(false);
@@ -676,6 +774,7 @@ public class PlayerController2D : MonoBehaviour
     // Flow / momentum meter
     private void UpdateFlow(float dt)
     {
+        // Riding a platform alone should not build flow.
         float horizontalSpeed = Mathf.Abs(rb.linearVelocity.x - PlatformVelocity.x);
         bool flowing = IsDashing || horizontalSpeed >= profile.MaxRunSpeed * profile.FlowSpeedThreshold;
 
@@ -702,7 +801,9 @@ public class PlayerController2D : MonoBehaviour
     public void SetSwinging(bool swinging)
     {
         if (IsSwinging == swinging)
+        {
             return;
+        }
 
         IsSwinging = swinging;
         isJumping = false;
@@ -777,13 +878,15 @@ public class PlayerController2D : MonoBehaviour
     {
         Collider2D c = col != null ? col : GetComponent<Collider2D>();
         if (c == null)
+        {
             return;
+        }
 
         Bounds b = c.bounds;
         Gizmos.color = Color.green;
         Gizmos.DrawWireCube(new Vector2(b.center.x, b.min.y - groundCheckDepth * 0.5f), new Vector2(b.size.x * 0.9f, groundCheckDepth));
         Gizmos.color = Color.cyan;
-        var wallSize = new Vector2(wallCheckDistance, b.size.y * 0.7f);
+        Vector2 wallSize = new Vector2(wallCheckDistance, b.size.y * 0.7f);
         Gizmos.DrawWireCube(new Vector2(b.max.x + wallCheckDistance * 0.5f, b.center.y), wallSize);
         Gizmos.DrawWireCube(new Vector2(b.min.x - wallCheckDistance * 0.5f, b.center.y), wallSize);
     }

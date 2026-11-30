@@ -71,10 +71,14 @@ public class CraneSwingPlatform2D : MonoBehaviour, IResettable, IPlatformVelocit
     private void UpdateCable()
     {
         if (pivotMarker != null)
+        {
             pivotMarker.transform.position = PivotPosition;
+        }
 
         if (cable == null)
+        {
             return;
+        }
 
         Vector2 attachment = transform.TransformPoint(cableAttachment);
         Vector2 delta = PivotPosition - attachment;

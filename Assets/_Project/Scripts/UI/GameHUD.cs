@@ -35,14 +35,20 @@ public class GameHUD : MonoBehaviour
     private void Start()
     {
         if (player == null)
+        {
             player = FindFirstObjectByType<PlayerController2D>();
+        }
 
         checkpoints = CheckpointManager.Instance;
         if (checkpoints != null)
+        {
             checkpoints.OnCheckpointActivated += HandleCheckpointActivated;
+        }
 
         if (checkpointGroup != null)
+        {
             checkpointGroup.alpha = 0f;
+        }
 
         UpdateTimerText();
     }
@@ -54,13 +60,17 @@ public class GameHUD : MonoBehaviour
     private void OnDestroy()
     {
         if (checkpoints != null)
+        {
             checkpoints.OnCheckpointActivated -= HandleCheckpointActivated;
+        }
     }
 
     private void Update()
     {
         if (timerRunning)
+        {
             ElapsedTime += Time.deltaTime;
+        }
 
         UpdateTimerText();
         UpdateFlowMeter();
@@ -70,11 +80,15 @@ public class GameHUD : MonoBehaviour
     private void UpdateTimerText()
     {
         if (timerText == null)
+        {
             return;
+        }
 
         int centiseconds = Mathf.FloorToInt(ElapsedTime * 100f);
         if (centiseconds == lastTimerCentiseconds)
+        {
             return;
+        }
 
         lastTimerCentiseconds = centiseconds;
         int minutes = centiseconds / 6000;
@@ -85,8 +99,11 @@ public class GameHUD : MonoBehaviour
     private void UpdateFlowMeter()
     {
         if (player == null)
+        {
             return;
+        }
 
+        // Use unscaled time so the meter still moves while paused.
         displayedFlow = Mathf.Lerp(displayedFlow, player.CurrentFlow, 1f - Mathf.Exp(-flowSmoothing * Time.unscaledDeltaTime));
 
         if (flowFill != null)
@@ -95,13 +112,17 @@ public class GameHUD : MonoBehaviour
             flowFill.color = flowColor.Evaluate(displayedFlow);
         }
         if (flowGroup != null)
+        {
             flowGroup.alpha = Mathf.Lerp(idleAlpha, activeAlpha, displayedFlow);
+        }
     }
 
     private void UpdateCheckpointFade()
     {
         if (checkpointGroup == null)
+        {
             return;
+        }
 
         float age = Time.unscaledTime - checkpointShownAt;
         checkpointGroup.alpha = age < checkpointHoldTime
@@ -112,7 +133,9 @@ public class GameHUD : MonoBehaviour
     private void HandleCheckpointActivated(Checkpoint2D checkpoint)
     {
         if (checkpointText != null)
+        {
             checkpointText.text = checkpoint.DisplayName;
+        }
         checkpointShownAt = Time.unscaledTime;
     }
 
@@ -120,7 +143,7 @@ public class GameHUD : MonoBehaviour
 
     private static Gradient DefaultFlowGradient()
     {
-        var gradient = new Gradient();
+        Gradient gradient = new Gradient();
         gradient.SetKeys(
             new[]
             {
