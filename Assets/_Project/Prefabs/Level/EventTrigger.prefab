@@ -44,18 +44,38 @@ BoxCollider2D:
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
-  m_IncludeLayers: {serializedVersion: 2, m_Bits: 0}
-  m_ExcludeLayers: {serializedVersion: 2, m_Bits: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
   m_LayerOverridePriority: 0
-  m_ForceSendLayers: {serializedVersion: 2, m_Bits: 4294967295}
-  m_ForceReceiveLayers: {serializedVersion: 2, m_Bits: 4294967295}
-  m_ContactCaptureLayers: {serializedVersion: 2, m_Bits: 4294967295}
-  m_CallbackLayers: {serializedVersion: 2, m_Bits: 4294967295}
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 1.5}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
   m_AutoTiling: 0
   m_Size: {x: 2, y: 3}
   m_EdgeRadius: 0
@@ -71,5 +91,27 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d40e09c29fb041648bbb7b41bc3f457a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  activation: 0
+  interactKey: 102
+  interactButton: 333
+  interactPrompt: Press F
+  triggerOnce: 1
+  delay: 0
+  resetOnRespawn: 0
   messages:
   - Your text here
+  secondsPerMessage: 3
+  freezePlayerWhileText: 0
+  enableObjects: []
+  disableObjects: []
+  sound: {fileID: 0}
+  soundVolume: 1
+  onTriggered:
+    m_PersistentCalls:
+      m_Calls: []
+  onPlayerEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  onPlayerExit:
+    m_PersistentCalls:
+      m_Calls: []
