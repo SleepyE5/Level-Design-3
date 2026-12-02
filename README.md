@@ -63,6 +63,24 @@ Wire **On Pressed** and **On Released** on the button component to your mechanis
 
 Place `Assets/_Project/Prefabs/Level/CraneSwingPlatform.prefab` at the lowest point of its swing. Select it to preview its motion and swing arc, then drag the pivot handle vertically to line it up with your crane artwork. Adjust **Rope Length**, **Swing Angle**, **Cycle Duration**, and **Phase Offset** in the Inspector. The platform stays level as it swings, and the cable is visual only.
 
+## Sci-fi tileset
+
+The tileset is in `Assets/_Project/Art/Tiles/sci-fi_tileset`. Tiles are 32x32 pixels, so one tile is one unit.
+
+### Basic setup
+
+1. Open **Window > 2D > Tile Palette** and pick **SciFi_Tileset_Solid** (ground and walls) or **SciFi_Tileset_Decor** (props) from the dropdown.
+2. In your scene, create **GameObject > 2D Object > Tilemap > Rectangular**.
+3. On the new Tilemap's **Tilemap Renderer**, set **Order in Layer** to -5 so the player and props draw in front.
+4. Paint with the brush (B), fill a box with (U) and erase with (D):
+   - stone tiles with the yellow trim on every side that faces open air
+   - the plain dark tile inside big blocks
+5. To make the tiles solid, add **Tilemap Collider 2D** to the Tilemap and set the object's layer to **Ground**.
+
+For wall-jump walls and other gameplay blocks, keep using `Platform.prefab` / `WallJumpBlock.prefab` for the collision. Turn off their **Sprite Renderer** and paint tiles over them.
+
+The sky and city background are under **Main Camera > SciFi_Backdrop**.
+
 ## Rules to avoid merge conflicts
 
 - Only edit your own level folder and scene.

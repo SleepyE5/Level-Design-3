@@ -13,6 +13,9 @@ public class Checkpoint2D : MonoBehaviour
     [Header("Visuals")]
     [SerializeField] private GameObject activeVisual;
     [SerializeField] private GameObject inactiveVisual;
+    [Tooltip("Played once on the active visual's sprite when reached; it stays on the last frame.")]
+    [SerializeField] private Sprite[] activateFrames;
+    [SerializeField] private float activateFramesPerSecond = 12f;
     [SerializeField] private AudioClip activateSound;
     [SerializeField] private UnityEvent onActivated;
 
@@ -58,6 +61,21 @@ public class Checkpoint2D : MonoBehaviour
         {
             AudioManager.PlaySfx(activateSound);
             onActivated?.Invoke();
+            if (activateFrames != null && activateFrames.Length > 0 && activeVisual != null && isActiveAndEnabled
+                && activeVisual.TryGetComponent(out SpriteRenderer activeSprite))
+            {
+                StartCoroutine(PlayActivateFrames(activeSprite));
+            }
+        }
+    }
+
+    private System.Collections.IEnumerator PlayActivateFrames(SpriteRenderer target)
+    {
+        var wait = new WaitForSeconds(1f / Mathf.Max(1f, activateFramesPerSecond));
+        foreach (Sprite frame in activateFrames)
+        {
+            target.sprite = frame;
+            yield return wait;
         }
     }
 

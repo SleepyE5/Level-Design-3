@@ -202,23 +202,50 @@ MonoBehaviour:
   animator: {fileID: 0}
   runThreshold: 0.5
   idle:
-    frames: []
+    frames: 
+    - {fileID: 21300000, guid: d83b8442bb864954f84cf1b68674066f, type: 3}
+    - {fileID: 21300000, guid: df47cefeb060af247840e88f24f143af, type: 3}
+    - {fileID: 21300000, guid: bdcf94fa95eaf524d9b6f3938ece5986, type: 3}
+    - {fileID: 21300000, guid: c388e82f1eccc59448f3a577bf7418a8, type: 3}
+    - {fileID: 21300000, guid: dc94529e7fdd2a24d83b0f3cb144029a, type: 3}
+    - {fileID: 21300000, guid: da9ce72ead095674092ff8121ec2ab15, type: 3}
+    - {fileID: 21300000, guid: a3994d80645e2724ebda0c93e806ca61, type: 3}
+    - {fileID: 21300000, guid: 6fdce29e7577d444f9bb0bc26fec8f89, type: 3}
+    - {fileID: 21300000, guid: f3489db2a9fa69844b3ed3be26fe8d85, type: 3}
+    - {fileID: 21300000, guid: 11e31bc4d1a73744fb96b5d75ce590da, type: 3}
+    - {fileID: 21300000, guid: 4d6672c3258b2a842b5b354c24f40204, type: 3}
+    - {fileID: 21300000, guid: efdd2179bc33a7a41a5622b9b2e82581, type: 3}
+    - {fileID: 21300000, guid: 652ebf721eb4e6644ae947dbfa590e38, type: 3}
+    - {fileID: 21300000, guid: 3457a46b40710294a88c609d01fd5b9a, type: 3}
+    - {fileID: 21300000, guid: f0791922d4b164a429e6a138153ad4ac, type: 3}
+    - {fileID: 21300000, guid: 01f9ed901119bc4468616477144d98e1, type: 3}
+    - {fileID: 21300000, guid: 4fb0905a62420c04a82af9a38ea25850, type: 3}
+    - {fileID: 21300000, guid: 88b7a477f6108e44bb7483d0687ab9ea, type: 3}
+    - {fileID: 21300000, guid: 5f8e17a0eb347b049943d10f77dc055a, type: 3}
+    - {fileID: 21300000, guid: ae00040aaadfc64408d1482059952109, type: 3}
     framesPerSecond: 10
     loop: 1
   run:
-    frames: []
+    frames: 
+    - {fileID: 21300000, guid: 067a62be04348ff4982f7397c52b0a1a, type: 3}
+    - {fileID: 21300000, guid: b8a5980151ec5934a980d37069400b25, type: 3}
+    - {fileID: 21300000, guid: 44218b92f01a89b459b407b74e005241, type: 3}
+    - {fileID: 21300000, guid: f0681804daf354241ab2ae62fbba6e3d, type: 3}
     framesPerSecond: 10
     loop: 1
   jump:
-    frames: []
+    frames: 
+    - {fileID: 21300000, guid: d5e344eecd5ccfa4f91a059c707a9ca4, type: 3}
     framesPerSecond: 10
     loop: 1
   fall:
-    frames: []
+    frames: 
+    - {fileID: 21300000, guid: d5e344eecd5ccfa4f91a059c707a9ca4, type: 3}
     framesPerSecond: 10
     loop: 1
   wallSlide:
-    frames: []
+    frames: 
+    - {fileID: 21300000, guid: 47195016f5f07884c8b4501c3638a353, type: 3}
     framesPerSecond: 10
     loop: 1
   wallRun:
@@ -226,11 +253,13 @@ MonoBehaviour:
     framesPerSecond: 10
     loop: 1
   dash:
-    frames: []
+    frames: 
+    - {fileID: 21300000, guid: a1ab32abee4606944bdaec9c825f14c6, type: 3}
     framesPerSecond: 10
     loop: 1
   swing:
-    frames: []
+    frames: 
+    - {fileID: 21300000, guid: 9c1c7ee664bf6ca4b9ca53a37ba25685, type: 3}
     framesPerSecond: 10
     loop: 1
 --- !u!114 &100015
@@ -337,7 +366,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 10
-  m_Sprite: {fileID: 21300000, guid: 75e78fffa3a24a399fce6580a23c9d90, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 764b9c8a3e1484647ab8ec93a226a6e5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -424,11 +453,11 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 9
-  m_Sprite: {fileID: 21300000, guid: 19ce343643cc477c8e9b0f3a1c7e650b, type: 3}
-  m_Color: {r: 0.35, g: 0.75, b: 0.3, a: 1}
+  m_Sprite: {fileID: 21300000, guid: 25e626d3b48182842a70a8ea32bb81bb, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
-  m_DrawMode: 1
+  m_DrawMode: 2
   m_Size: {x: 0.12, y: 1}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
