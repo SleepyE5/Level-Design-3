@@ -172,7 +172,7 @@ public class SettingsMenuUI : MonoBehaviour
             return;
         }
 
-        if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.JoystickButton1))
+        if (Input.GetKeyDown(KeyCode.Escape) || GamepadInput.BackPressed)
         {
             Close();
         }

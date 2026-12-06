@@ -11,6 +11,7 @@ public class Lift2D : MonoBehaviour, IResettable, IPlatformVelocity
     [SerializeField] private float riseSpeed = 3f;
     [SerializeField] private float returnSpeed = 2f;
     [SerializeField] private AnimationCurve speedEasing = AnimationCurve.EaseInOut(0f, 0.3f, 1f, 1f);
+    [SerializeField, Range(0.01f, 1f)] private float minSpeedScale = 0.2f;
 
     [Header("Riding")]
     [Tooltip("Seconds standing on it before it starts to rise.")]
@@ -59,7 +60,9 @@ public class Lift2D : MonoBehaviour, IResettable, IPlatformVelocity
         float before = progress;
         if (direction != 0 && distance > 0f)
         {
-            float speed = (direction > 0 ? riseSpeed : returnSpeed) * speedEasing.Evaluate(direction > 0 ? progress : 1f - progress);
+            // Keep a floor under the easing so a curve that starts at 0 can't leave the lift stuck
+            float ease = Mathf.Max(minSpeedScale, speedEasing.Evaluate(direction > 0 ? progress : 1f - progress));
+            float speed = (direction > 0 ? riseSpeed : returnSpeed) * ease;
             progress = Mathf.Clamp01(progress + direction * speed * dt / distance);
         }
 

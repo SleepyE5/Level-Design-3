@@ -16,7 +16,6 @@ public class EventTrigger2D : MonoBehaviour, IResettable
     [Header("When")]
     [SerializeField] private Activation activation = Activation.OnEnter;
     [SerializeField] private KeyCode interactKey = KeyCode.F;
-    [SerializeField] private KeyCode interactButton = KeyCode.JoystickButton3;
     [SerializeField] private string interactPrompt = "Press F";
     [SerializeField] private bool triggerOnce = true;
     [SerializeField] private float delay;
@@ -56,7 +55,7 @@ public class EventTrigger2D : MonoBehaviour, IResettable
         {
             return;
         }
-        if (Input.GetKeyDown(interactKey) || Input.GetKeyDown(interactButton))
+        if (Input.GetKeyDown(interactKey) || GamepadInput.InteractPressed)
         {
             Fire();
         }

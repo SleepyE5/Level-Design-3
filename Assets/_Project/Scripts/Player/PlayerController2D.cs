@@ -10,8 +10,6 @@ public class PlayerController2D : MonoBehaviour
     [Header("Input")]
     [SerializeField] private KeyCode jumpKey = KeyCode.Space;
     [SerializeField] private KeyCode dashKey = KeyCode.LeftShift;
-    [SerializeField] private KeyCode jumpButton = KeyCode.JoystickButton0;
-    [SerializeField] private KeyCode dashButton = KeyCode.JoystickButton2;
     [SerializeField, Range(0f, 1f)] private float inputDeadZone = 0.25f;
     [SerializeField] private float dashBufferTime = 0.08f;
 
@@ -169,13 +167,18 @@ public class PlayerController2D : MonoBehaviour
         KeyCode dash = GameSettings.GetKey(BindableAction.Dash, dashKey);
 
         moveInput = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical"));
-        jumpHeld = Input.GetKey(jump) || Input.GetKey(jumpButton);
+        Vector2 padMove = GamepadInput.Move;
+        if (padMove.sqrMagnitude > moveInput.sqrMagnitude)
+        {
+            moveInput = padMove;
+        }
+        jumpHeld = Input.GetKey(jump) || GamepadInput.JumpHeld;
 
-        if (Input.GetKeyDown(jump) || Input.GetKeyDown(jumpButton))
+        if (Input.GetKeyDown(jump) || GamepadInput.JumpPressed)
         {
             lastJumpPressedTime = Time.time;
         }
-        if (Input.GetKeyDown(dash) || Input.GetKeyDown(dashButton))
+        if (Input.GetKeyDown(dash) || GamepadInput.DashPressed)
         {
             lastDashPressedTime = Time.time;
         }

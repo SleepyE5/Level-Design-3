@@ -17,7 +17,6 @@ public class PauseMenuUI : MonoBehaviour
 
     [Header("Input")]
     [SerializeField] private KeyCode pauseKey = KeyCode.Escape;
-    [SerializeField] private KeyCode pauseButton = KeyCode.JoystickButton7;
     [SerializeField] private bool pauseAudio = true;
 
     private bool levelFinished;
@@ -68,7 +67,7 @@ public class PauseMenuUI : MonoBehaviour
             return;
         }
 
-        if (Input.GetKeyDown(pauseKey) || Input.GetKeyDown(pauseButton))
+        if (Input.GetKeyDown(pauseKey) || GamepadInput.PausePressed)
         {
             TogglePause();
         }

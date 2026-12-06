@@ -8,7 +8,6 @@ public class VineSwing2D : MonoBehaviour
 {
     [Header("Input")]
     [SerializeField] private KeyCode swingKey = KeyCode.E;
-    [SerializeField] private KeyCode swingButton = KeyCode.JoystickButton5;
     [SerializeField] private float grabBufferTime = 0.15f;
 
     [Header("Swing")]
@@ -96,8 +95,8 @@ public class VineSwing2D : MonoBehaviour
         }
 
         KeyCode swing = GameSettings.GetKey(BindableAction.Swing, swingKey);
-        held = Input.GetKey(swing) || Input.GetKey(swingButton);
-        if (Input.GetKeyDown(swing) || Input.GetKeyDown(swingButton))
+        held = Input.GetKey(swing) || GamepadInput.SwingHeld;
+        if (Input.GetKeyDown(swing) || GamepadInput.SwingPressed)
         {
             lastPressTime = Time.time;
         }

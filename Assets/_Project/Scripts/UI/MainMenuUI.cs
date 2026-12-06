@@ -77,7 +77,7 @@ public class MainMenuUI : MonoBehaviour
         {
             return;
         }
-        if (levelSelectPanel != null && levelSelectPanel.activeSelf && Input.GetKeyDown(KeyCode.Escape))
+        if (levelSelectPanel != null && levelSelectPanel.activeSelf && (Input.GetKeyDown(KeyCode.Escape) || GamepadInput.BackPressed))
         {
             CloseLevelSelect();
         }

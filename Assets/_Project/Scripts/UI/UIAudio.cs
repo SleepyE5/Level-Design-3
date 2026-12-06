@@ -42,7 +42,7 @@ public class UIHoverSound : MonoBehaviour, IPointerEnterHandler, ISelectHandler
     public void OnSelect(BaseEventData eventData)
     {
         // Only when moving with keys or a stick, not when a menu picks its first button
-        if (Input.GetAxisRaw("Vertical") != 0f || Input.GetAxisRaw("Horizontal") != 0f)
+        if (Input.GetAxisRaw("Vertical") != 0f || Input.GetAxisRaw("Horizontal") != 0f || GamepadInput.Move != Vector2.zero)
         {
             owner.PlayHover();
         }
