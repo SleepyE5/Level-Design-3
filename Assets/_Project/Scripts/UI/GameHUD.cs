@@ -84,6 +84,8 @@ public class GameHUD : MonoBehaviour
             return;
         }
 
+        timerText.enabled = GameSettings.ShowTimer;
+
         int centiseconds = Mathf.FloorToInt(ElapsedTime * 100f);
         if (centiseconds == lastTimerCentiseconds)
         {
@@ -113,7 +115,7 @@ public class GameHUD : MonoBehaviour
         }
         if (flowGroup != null)
         {
-            flowGroup.alpha = Mathf.Lerp(idleAlpha, activeAlpha, displayedFlow);
+            flowGroup.alpha = GameSettings.ShowFlowMeter ? Mathf.Lerp(idleAlpha, activeAlpha, displayedFlow) : 0f;
         }
     }
 

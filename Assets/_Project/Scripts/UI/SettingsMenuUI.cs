@@ -30,6 +30,11 @@ public class SettingsMenuUI : MonoBehaviour
 
     [Header("Display")]
     [SerializeField] private Toggle fullscreenToggle;
+    [SerializeField] private Toggle vsyncToggle;
+
+    [Header("Interface")]
+    [SerializeField] private Toggle showTimerToggle;
+    [SerializeField] private Toggle showFlowMeterToggle;
 
     [Header("Controls")]
     [SerializeField] private RebindRow[] rebinds;
@@ -80,6 +85,18 @@ public class SettingsMenuUI : MonoBehaviour
         if (fullscreenToggle != null)
         {
             fullscreenToggle.onValueChanged.AddListener(v => GameSettings.Fullscreen = v);
+        }
+        if (vsyncToggle != null)
+        {
+            vsyncToggle.onValueChanged.AddListener(v => GameSettings.VSync = v);
+        }
+        if (showTimerToggle != null)
+        {
+            showTimerToggle.onValueChanged.AddListener(v => GameSettings.ShowTimer = v);
+        }
+        if (showFlowMeterToggle != null)
+        {
+            showFlowMeterToggle.onValueChanged.AddListener(v => GameSettings.ShowFlowMeter = v);
         }
         if (resetButton != null)
         {
@@ -178,6 +195,18 @@ public class SettingsMenuUI : MonoBehaviour
         if (fullscreenToggle != null)
         {
             fullscreenToggle.SetIsOnWithoutNotify(GameSettings.Fullscreen);
+        }
+        if (vsyncToggle != null)
+        {
+            vsyncToggle.SetIsOnWithoutNotify(GameSettings.VSync);
+        }
+        if (showTimerToggle != null)
+        {
+            showTimerToggle.SetIsOnWithoutNotify(GameSettings.ShowTimer);
+        }
+        if (showFlowMeterToggle != null)
+        {
+            showFlowMeterToggle.SetIsOnWithoutNotify(GameSettings.ShowFlowMeter);
         }
 
         if (rebinds == null)
