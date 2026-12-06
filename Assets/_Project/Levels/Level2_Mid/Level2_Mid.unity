@@ -35293,11 +35293,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 100002, guid: fc749433f5304149ba2969cb69bb0db0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.29
+      value: 102.48
       objectReference: {fileID: 0}
     - target: {fileID: 100002, guid: fc749433f5304149ba2969cb69bb0db0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.17
+      value: 29.61
       objectReference: {fileID: 0}
     - target: {fileID: 100002, guid: fc749433f5304149ba2969cb69bb0db0, type: 3}
       propertyPath: m_LocalPosition.z
@@ -51909,17 +51909,49 @@ PrefabInstance:
       propertyPath: m_Size.x
       value: 4.859146
       objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: dc348c2790a74915ae3c541e6d69426b, type: 3}
+      propertyPath: m_SpriteTilingProperty.newSize.x
+      value: 4.859146
+      objectReference: {fileID: 0}
     - target: {fileID: 100006, guid: dc348c2790a74915ae3c541e6d69426b, type: 3}
       propertyPath: player
       value: 
       objectReference: {fileID: 140107243}
     - target: {fileID: 100006, guid: dc348c2790a74915ae3c541e6d69426b, type: 3}
       propertyPath: travel.y
-      value: 15
+      value: 15.4
       objectReference: {fileID: 0}
     - target: {fileID: 100006, guid: dc348c2790a74915ae3c541e6d69426b, type: 3}
       propertyPath: riseSpeed
-      value: 5
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 100006, guid: dc348c2790a74915ae3c541e6d69426b, type: 3}
+      propertyPath: speedEasing.m_Curve.Array.data[0].value
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100006, guid: dc348c2790a74915ae3c541e6d69426b, type: 3}
+      propertyPath: speedEasing.m_Curve.Array.data[0].inSlope
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100006, guid: dc348c2790a74915ae3c541e6d69426b, type: 3}
+      propertyPath: speedEasing.m_Curve.Array.data[1].inSlope
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100006, guid: dc348c2790a74915ae3c541e6d69426b, type: 3}
+      propertyPath: speedEasing.m_Curve.Array.data[0].outSlope
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100006, guid: dc348c2790a74915ae3c541e6d69426b, type: 3}
+      propertyPath: speedEasing.m_Curve.Array.data[1].outSlope
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100006, guid: dc348c2790a74915ae3c541e6d69426b, type: 3}
+      propertyPath: speedEasing.m_Curve.Array.data[0].tangentMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100006, guid: dc348c2790a74915ae3c541e6d69426b, type: 3}
+      propertyPath: speedEasing.m_Curve.Array.data[1].tangentMode
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -76083,7 +76115,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 100003, guid: c314dc8ca70e4fa2833d4c441e9827d7, type: 3}
       propertyPath: m_Size.y
-      value: 17.261108
+      value: 15.62743
       objectReference: {fileID: 0}
     - target: {fileID: 100003, guid: c314dc8ca70e4fa2833d4c441e9827d7, type: 3}
       propertyPath: m_Offset.x
@@ -76091,7 +76123,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 100003, guid: c314dc8ca70e4fa2833d4c441e9827d7, type: 3}
       propertyPath: m_Offset.y
-      value: -2.3694458
+      value: -1.5526066
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
