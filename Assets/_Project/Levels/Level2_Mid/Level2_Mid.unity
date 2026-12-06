@@ -35293,11 +35293,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 100002, guid: fc749433f5304149ba2969cb69bb0db0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 102.48
+      value: 3.1
       objectReference: {fileID: 0}
     - target: {fileID: 100002, guid: fc749433f5304149ba2969cb69bb0db0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 29.61
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 100002, guid: fc749433f5304149ba2969cb69bb0db0, type: 3}
       propertyPath: m_LocalPosition.z
@@ -64471,6 +64471,10 @@ PrefabInstance:
     - target: {fileID: 100001, guid: bf09936710ed4ecd923b5861b27c94c0, type: 3}
       propertyPath: m_Name
       value: EventTrigger (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: bf09936710ed4ecd923b5861b27c94c0, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 100002, guid: bf09936710ed4ecd923b5861b27c94c0, type: 3}
       propertyPath: m_LocalPosition.x
