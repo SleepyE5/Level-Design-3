@@ -12,3 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: edacd68f252b466da2ce3ae1c6dfc847, type: 3}
   m_Name: PlayerProfile_Level3_Finale
   m_EditorClassIdentifier: 
+  allowVineSwing: 1
