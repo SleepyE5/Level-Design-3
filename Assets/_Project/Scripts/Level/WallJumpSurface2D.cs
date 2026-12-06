@@ -22,7 +22,16 @@ public class WallJumpSurface2D : MonoBehaviour
 
     private void OnValidate()
     {
-        ApplyWallLayer();
+#if UNITY_EDITOR
+        // Unity doesn't allow layer changes inside OnValidate, so do it right after
+        UnityEditor.EditorApplication.delayCall += () =>
+        {
+            if (this != null)
+            {
+                ApplyWallLayer();
+            }
+        };
+#endif
     }
 
     private int ResolveWallLayer()
