@@ -202,7 +202,7 @@ MonoBehaviour:
   animator: {fileID: 0}
   runThreshold: 0.5
   idle:
-    frames: 
+    frames:
     - {fileID: 21300000, guid: d83b8442bb864954f84cf1b68674066f, type: 3}
     - {fileID: 21300000, guid: df47cefeb060af247840e88f24f143af, type: 3}
     - {fileID: 21300000, guid: bdcf94fa95eaf524d9b6f3938ece5986, type: 3}
@@ -226,7 +226,7 @@ MonoBehaviour:
     framesPerSecond: 10
     loop: 1
   run:
-    frames: 
+    frames:
     - {fileID: 21300000, guid: 067a62be04348ff4982f7397c52b0a1a, type: 3}
     - {fileID: 21300000, guid: b8a5980151ec5934a980d37069400b25, type: 3}
     - {fileID: 21300000, guid: 44218b92f01a89b459b407b74e005241, type: 3}
@@ -234,17 +234,17 @@ MonoBehaviour:
     framesPerSecond: 10
     loop: 1
   jump:
-    frames: 
+    frames:
     - {fileID: 21300000, guid: d5e344eecd5ccfa4f91a059c707a9ca4, type: 3}
     framesPerSecond: 10
     loop: 1
   fall:
-    frames: 
+    frames:
     - {fileID: 21300000, guid: d5e344eecd5ccfa4f91a059c707a9ca4, type: 3}
     framesPerSecond: 10
     loop: 1
   wallSlide:
-    frames: 
+    frames:
     - {fileID: 21300000, guid: 47195016f5f07884c8b4501c3638a353, type: 3}
     framesPerSecond: 10
     loop: 1
@@ -253,12 +253,12 @@ MonoBehaviour:
     framesPerSecond: 10
     loop: 1
   dash:
-    frames: 
+    frames:
     - {fileID: 21300000, guid: a1ab32abee4606944bdaec9c825f14c6, type: 3}
     framesPerSecond: 10
     loop: 1
   swing:
-    frames: 
+    frames:
     - {fileID: 21300000, guid: 9c1c7ee664bf6ca4b9ca53a37ba25685, type: 3}
     framesPerSecond: 10
     loop: 1
@@ -371,7 +371,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.8, y: 1}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -458,7 +458,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 0.12, y: 1}
+  m_Size: {x: 0.125, y: 1}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
