@@ -16,6 +16,9 @@ public static class GameSettings
     private const string MusicKey = "Settings_MusicVolume";
     private const string SfxKey = "Settings_SfxVolume";
     private const string FullscreenKey = "Settings_Fullscreen";
+    private const string VSyncKey = "Settings_VSync";
+    private const string ShowTimerKey = "Settings_ShowTimer";
+    private const string ShowFlowKey = "Settings_ShowFlowMeter";
     private const string BindingPrefix = "Settings_Key_";
 
     public static event Action OnChanged;
@@ -25,6 +28,8 @@ public static class GameSettings
     private static float masterVolume = 1f;
     private static float musicVolume = 1f;
     private static float sfxVolume = 1f;
+    private static bool showTimer = true;
+    private static bool showFlowMeter = true;
 
     public static float MasterVolume
     {
@@ -53,6 +58,29 @@ public static class GameSettings
             PlayerPrefs.SetInt(FullscreenKey, value ? 1 : 0);
             OnChanged?.Invoke();
         }
+    }
+
+    public static bool VSync
+    {
+        get => QualitySettings.vSyncCount > 0;
+        set
+        {
+            QualitySettings.vSyncCount = value ? 1 : 0;
+            PlayerPrefs.SetInt(VSyncKey, value ? 1 : 0);
+            OnChanged?.Invoke();
+        }
+    }
+
+    public static bool ShowTimer
+    {
+        get { Load(); return showTimer; }
+        set { Load(); showTimer = value; PlayerPrefs.SetInt(ShowTimerKey, value ? 1 : 0); OnChanged?.Invoke(); }
+    }
+
+    public static bool ShowFlowMeter
+    {
+        get { Load(); return showFlowMeter; }
+        set { Load(); showFlowMeter = value; PlayerPrefs.SetInt(ShowFlowKey, value ? 1 : 0); OnChanged?.Invoke(); }
     }
 
     public static KeyCode DefaultKey(BindableAction action)
@@ -94,6 +122,12 @@ public static class GameSettings
         PlayerPrefs.SetFloat(MasterKey, 1f);
         PlayerPrefs.SetFloat(MusicKey, 1f);
         PlayerPrefs.SetFloat(SfxKey, 1f);
+
+        showTimer = showFlowMeter = true;
+        PlayerPrefs.SetInt(ShowTimerKey, 1);
+        PlayerPrefs.SetInt(ShowFlowKey, 1);
+        QualitySettings.vSyncCount = 1;
+        PlayerPrefs.SetInt(VSyncKey, 1);
         Apply();
     }
 
@@ -115,6 +149,10 @@ public static class GameSettings
         {
             Screen.fullScreen = PlayerPrefs.GetInt(FullscreenKey) == 1;
         }
+        if (PlayerPrefs.HasKey(VSyncKey))
+        {
+            QualitySettings.vSyncCount = PlayerPrefs.GetInt(VSyncKey) == 1 ? 1 : 0;
+        }
         AudioListener.volume = masterVolume;
     }
 
@@ -129,6 +167,8 @@ public static class GameSettings
         masterVolume = PlayerPrefs.GetFloat(MasterKey, 1f);
         musicVolume = PlayerPrefs.GetFloat(MusicKey, 1f);
         sfxVolume = PlayerPrefs.GetFloat(SfxKey, 1f);
+        showTimer = PlayerPrefs.GetInt(ShowTimerKey, 1) == 1;
+        showFlowMeter = PlayerPrefs.GetInt(ShowFlowKey, 1) == 1;
 
         foreach (BindableAction action in Enum.GetValues(typeof(BindableAction)))
         {
