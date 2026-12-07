@@ -1425,6 +1425,14 @@ PrefabInstance:
       propertyPath: playerProfile
       value: 
       objectReference: {fileID: 11400000, guid: 0e7a762560ce4d618fcf48b8c9942f8a, type: 2}
+    - target: {fileID: 100005, guid: d40a39dabb0044a9af237536954b13fd, type: 3}
+      propertyPath: music
+      value: 
+      objectReference: {fileID: 8300000, guid: 508f256d651b34387a144fb4e211e0ef, type: 3}
+    - target: {fileID: 100005, guid: d40a39dabb0044a9af237536954b13fd, type: 3}
+      propertyPath: volume
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1590,13 +1598,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 100004, guid: f76628a52416401da51b2758dd63ad9a, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 100
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 100004, guid: f76628a52416401da51b2758dd63ad9a, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.y
       value: 1
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 100003, guid: f76628a52416401da51b2758dd63ad9a, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []

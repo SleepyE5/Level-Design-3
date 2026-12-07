@@ -2196,6 +2196,14 @@ PrefabInstance:
       propertyPath: playerProfile
       value: 
       objectReference: {fileID: 11400000, guid: 6145e93d7eea43e0a7b5e97ce311a32e, type: 2}
+    - target: {fileID: 100005, guid: d40a39dabb0044a9af237536954b13fd, type: 3}
+      propertyPath: music
+      value: 
+      objectReference: {fileID: 8300000, guid: 508f256d651b34387a144fb4e211e0ef, type: 3}
+    - target: {fileID: 100005, guid: d40a39dabb0044a9af237536954b13fd, type: 3}
+      propertyPath: volume
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2587,7 +2595,7 @@ GameObject:
   - component: {fileID: 1009157425}
   - component: {fileID: 1009157424}
   - component: {fileID: 1009157426}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Tilemap
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49535,11 +49543,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 100002, guid: fc749433f5304149ba2969cb69bb0db0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.9
+      value: -1.19
       objectReference: {fileID: 0}
     - target: {fileID: 100002, guid: fc749433f5304149ba2969cb69bb0db0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.2
+      value: 0.11
       objectReference: {fileID: 0}
     - target: {fileID: 100002, guid: fc749433f5304149ba2969cb69bb0db0, type: 3}
       propertyPath: m_LocalPosition.z
@@ -50015,7 +50023,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 100002, guid: a92037df454e4e6aa4916c8549304993, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 38.39
+      value: 39.93
       objectReference: {fileID: 0}
     - target: {fileID: 100002, guid: a92037df454e4e6aa4916c8549304993, type: 3}
       propertyPath: m_LocalPosition.y
