@@ -29,7 +29,7 @@ Transform:
   m_GameObject: {fileID: 6101144063936819075}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.1, y: 0.7, z: -10}
+  m_LocalPosition: {x: -3.1, y: 0.7, z: -13.7}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -167,9 +167,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5987372744475585874}
     m_Modifications:
+    - target: {fileID: 103422558704203461, guid: c29aacac4d94443c89bf5c3a8b404c98, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -3.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2878810351024130994, guid: c29aacac4d94443c89bf5c3a8b404c98, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2878810351024130994, guid: c29aacac4d94443c89bf5c3a8b404c98, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -4.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307427545324298007, guid: c29aacac4d94443c89bf5c3a8b404c98, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 50.2
+      objectReference: {fileID: 0}
     - target: {fileID: 6599011734138700600, guid: c29aacac4d94443c89bf5c3a8b404c98, type: 3}
       propertyPath: m_Name
       value: SciFi_Backdrop
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973583412157386158, guid: c29aacac4d94443c89bf5c3a8b404c98, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 17.6
       objectReference: {fileID: 0}
     - target: {fileID: 8734683540148882742, guid: c29aacac4d94443c89bf5c3a8b404c98, type: 3}
       propertyPath: m_LocalPosition.x
@@ -181,7 +201,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8734683540148882742, guid: c29aacac4d94443c89bf5c3a8b404c98, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 20
+      value: 29
       objectReference: {fileID: 0}
     - target: {fileID: 8734683540148882742, guid: c29aacac4d94443c89bf5c3a8b404c98, type: 3}
       propertyPath: m_LocalRotation.w
