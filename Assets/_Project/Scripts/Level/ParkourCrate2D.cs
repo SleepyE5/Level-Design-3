@@ -30,6 +30,8 @@ public class ParkourCrate2D : MonoBehaviour, IResettable
 
     [Header("Pushable")]
     [SerializeField] private float pushMass = 3f;
+    [Tooltip("Caps sideways speed so the crate can't fly off ledges. 0 = no cap.")]
+    [SerializeField] private float maxPushSpeed = 0f;
 
     public bool IsBroken { get; private set; }
     public CrateMode Mode => mode;
@@ -63,6 +65,16 @@ public class ParkourCrate2D : MonoBehaviour, IResettable
         else if (rb != null)
         {
             rb.bodyType = RigidbodyType2D.Kinematic;
+        }
+    }
+
+    private void FixedUpdate()
+    {
+        if (mode == CrateMode.Pushable && maxPushSpeed > 0f && rb != null)
+        {
+            Vector2 v = rb.linearVelocity;
+            v.x = Mathf.Clamp(v.x, -maxPushSpeed, maxPushSpeed);
+            rb.linearVelocity = v;
         }
     }
 
