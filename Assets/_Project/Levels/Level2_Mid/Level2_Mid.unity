@@ -95132,10 +95132,3816 @@ MonoBehaviour:
   blendDistance: 0
   weight: 1
   sharedProfile: {fileID: 11400000, guid: d8223d3b1d5e43d6a650d82f4b69a2b9, type: 2}
+--- !u!1 &920000000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 920000001}
+  m_Layer: 0
+  m_Name: Overgrowth
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &920000001
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 920000000}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 921000001}
+  - {fileID: 921000011}
+  - {fileID: 921000021}
+  - {fileID: 921000031}
+  - {fileID: 921000041}
+  - {fileID: 921000051}
+  - {fileID: 921000061}
+  - {fileID: 921000071}
+  - {fileID: 921000081}
+  - {fileID: 921000091}
+  - {fileID: 921000101}
+  - {fileID: 921000111}
+  - {fileID: 921000121}
+  - {fileID: 921000131}
+  - {fileID: 921000141}
+  - {fileID: 921000151}
+  - {fileID: 921000161}
+  - {fileID: 921000171}
+  - {fileID: 921000181}
+  - {fileID: 921000191}
+  - {fileID: 921000201}
+  - {fileID: 921000211}
+  - {fileID: 921000221}
+  - {fileID: 921000231}
+  - {fileID: 921000241}
+  - {fileID: 921000251}
+  - {fileID: 921000261}
+  - {fileID: 921000271}
+  - {fileID: 921000281}
+  - {fileID: 921000291}
+  - {fileID: 921000301}
+  - {fileID: 921000311}
+  - {fileID: 921000321}
+  - {fileID: 921000331}
+  - {fileID: 921000341}
+  - {fileID: 921000351}
+  - {fileID: 921000361}
+  - {fileID: 921000371}
+  - {fileID: 921000381}
+  - {fileID: 921000391}
+  - {fileID: 921000401}
+  - {fileID: 921000411}
+  - {fileID: 921000421}
+  - {fileID: 921000431}
+  - {fileID: 921000441}
+  - {fileID: 921000451}
+  - {fileID: 921000461}
+  - {fileID: 921000471}
+  - {fileID: 921000481}
+  - {fileID: 921000491}
+  - {fileID: 921000501}
+  - {fileID: 921000511}
+  - {fileID: 921000521}
+  - {fileID: 921000531}
+  - {fileID: 921000541}
+  - {fileID: 921000551}
+  - {fileID: 921000561}
+  - {fileID: 921000571}
+  - {fileID: 921000581}
+  - {fileID: 921000591}
+  - {fileID: 921000601}
+  - {fileID: 921000611}
+  - {fileID: 921000621}
+  - {fileID: 921000631}
+  - {fileID: 921000641}
+  - {fileID: 921000651}
+  - {fileID: 921000661}
+  - {fileID: 921000671}
+  - {fileID: 921000681}
+  - {fileID: 921000691}
+  - {fileID: 921000701}
+  - {fileID: 921000711}
+  - {fileID: 921000721}
+  - {fileID: 921000731}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &921000000
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_Name
+      value: Moss_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 63.726
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.002
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+--- !u!4 &921000001 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+  m_PrefabInstance: {fileID: 921000000}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000010
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_Name
+      value: Moss_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 30.562
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.670
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+--- !u!4 &921000011 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+  m_PrefabInstance: {fileID: 921000010}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000020
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_Name
+      value: Moss_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.546
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 21.524
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+--- !u!4 &921000021 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+  m_PrefabInstance: {fileID: 921000020}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000030
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_Name
+      value: Vine_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -12.131
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -10.074
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+--- !u!4 &921000031 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+  m_PrefabInstance: {fileID: 921000030}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000040
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_Name
+      value: Vine_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 31.614
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -30.604
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+--- !u!4 &921000041 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+  m_PrefabInstance: {fileID: 921000040}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000050
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_Name
+      value: Vine_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 32.181
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 24.760
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+--- !u!4 &921000051 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+  m_PrefabInstance: {fileID: 921000050}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000060
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_Name
+      value: Moss_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 32.510
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 27.120
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+--- !u!4 &921000061 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+  m_PrefabInstance: {fileID: 921000060}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000070
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_Name
+      value: Moss_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 25.556
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 23.145
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+--- !u!4 &921000071 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+  m_PrefabInstance: {fileID: 921000070}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000080
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_Name
+      value: Vine_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 74.020
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -27.876
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+--- !u!4 &921000081 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+  m_PrefabInstance: {fileID: 921000080}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000090
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_Name
+      value: Vine_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 75.890
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -27.876
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+--- !u!4 &921000091 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+  m_PrefabInstance: {fileID: 921000090}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000100
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_Name
+      value: Moss_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 72.536
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 26.880
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+--- !u!4 &921000101 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+  m_PrefabInstance: {fileID: 921000100}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000110
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_Name
+      value: Moss_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 122.244
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 82.157
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+--- !u!4 &921000111 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+  m_PrefabInstance: {fileID: 921000110}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000120
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_Name
+      value: Vine_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 190.886
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 71.462
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+--- !u!4 &921000121 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+  m_PrefabInstance: {fileID: 921000120}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000130
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_Name
+      value: Moss_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 13.017
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 26.760
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+--- !u!4 &921000131 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+  m_PrefabInstance: {fileID: 921000130}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000140
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_Name
+      value: Vine_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 9.771
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 16.739
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+--- !u!4 &921000141 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+  m_PrefabInstance: {fileID: 921000140}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000150
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_Name
+      value: Moss_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 53.056
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.650
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+--- !u!4 &921000151 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+  m_PrefabInstance: {fileID: 921000150}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000160
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_Name
+      value: Vine_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 52.881
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 8.740
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+--- !u!4 &921000161 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+  m_PrefabInstance: {fileID: 921000160}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000170
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_Name
+      value: Moss_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 140.590
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 83.400
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+--- !u!4 &921000171 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+  m_PrefabInstance: {fileID: 921000170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000180
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_Name
+      value: Vine_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 141.416
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 71.718
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+--- !u!4 &921000181 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+  m_PrefabInstance: {fileID: 921000180}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000190
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_Name
+      value: Vine_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 140.231
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 71.718
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+--- !u!4 &921000191 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+  m_PrefabInstance: {fileID: 921000190}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000200
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_Name
+      value: Moss_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 75.115
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 75.400
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+--- !u!4 &921000201 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+  m_PrefabInstance: {fileID: 921000200}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000210
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_Name
+      value: Moss_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 196.080
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 110.722
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+--- !u!4 &921000211 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+  m_PrefabInstance: {fileID: 921000210}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000220
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_Name
+      value: Vine_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 196.129
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 71.515
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+--- !u!4 &921000221 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+  m_PrefabInstance: {fileID: 921000220}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000230
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_Name
+      value: Vine_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 70.157
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 41.140
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+--- !u!4 &921000231 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+  m_PrefabInstance: {fileID: 921000230}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000240
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_Name
+      value: Vine_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 115.226
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.216
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+--- !u!4 &921000241 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+  m_PrefabInstance: {fileID: 921000240}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000250
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_Name
+      value: Moss_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 63.613
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 62.169
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+--- !u!4 &921000251 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+  m_PrefabInstance: {fileID: 921000250}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000260
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_Name
+      value: Moss_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 61.684
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 16.050
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+--- !u!4 &921000261 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+  m_PrefabInstance: {fileID: 921000260}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000270
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_Name
+      value: Moss_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 44.098
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 17.600
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+--- !u!4 &921000271 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+  m_PrefabInstance: {fileID: 921000270}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000280
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_Name
+      value: Moss_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 25.385
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 17.540
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+--- !u!4 &921000281 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+  m_PrefabInstance: {fileID: 921000280}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000290
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_Name
+      value: Vine_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 23.265
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 16.630
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+--- !u!4 &921000291 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+  m_PrefabInstance: {fileID: 921000290}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000300
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_Name
+      value: Moss_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 101.928
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 29.258
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+--- !u!4 &921000301 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+  m_PrefabInstance: {fileID: 921000300}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000310
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_Name
+      value: Moss_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 55.228
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 98.795
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+--- !u!4 &921000311 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+  m_PrefabInstance: {fileID: 921000310}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000320
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_Name
+      value: Moss_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 151.825
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 88.739
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+--- !u!4 &921000321 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+  m_PrefabInstance: {fileID: 921000320}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000330
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_Name
+      value: Vine_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 152.448
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 72.797
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+--- !u!4 &921000331 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+  m_PrefabInstance: {fileID: 921000330}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000340
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_Name
+      value: Moss_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 156.418
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 78.983
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+--- !u!4 &921000341 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+  m_PrefabInstance: {fileID: 921000340}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000350
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_Name
+      value: Moss_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 103.793
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 44.442
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+--- !u!4 &921000351 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+  m_PrefabInstance: {fileID: 921000350}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000360
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_Name
+      value: Moss_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 93.605
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 80.410
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+--- !u!4 &921000361 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 9aec1e31278c40e5926b657711b1eea7, type: 3}
+  m_PrefabInstance: {fileID: 921000360}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000370
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_Name
+      value: Vine_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 93.608
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 79.500
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+--- !u!4 &921000371 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+  m_PrefabInstance: {fileID: 921000370}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000380
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_Name
+      value: Vine_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 93.978
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 79.500
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+--- !u!4 &921000381 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+  m_PrefabInstance: {fileID: 921000380}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000390
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_Name
+      value: Moss_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 164.847
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 94.762
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+--- !u!4 &921000391 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+  m_PrefabInstance: {fileID: 921000390}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000400
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_Name
+      value: Vine_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 167.002
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 75.728
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+--- !u!4 &921000401 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+  m_PrefabInstance: {fileID: 921000400}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000410
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_Name
+      value: Vine_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 65.498
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 43.337
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+--- !u!4 &921000411 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+  m_PrefabInstance: {fileID: 921000410}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000420
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_Name
+      value: Moss_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 68.812
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 75.436
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+--- !u!4 &921000421 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 704285e220634afa817c09b3c309a4e5, type: 3}
+  m_PrefabInstance: {fileID: 921000420}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000430
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_Name
+      value: Vine_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 68.784
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 70.090
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+--- !u!4 &921000431 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: adced74fba1e43e5a48294f14954453f, type: 3}
+  m_PrefabInstance: {fileID: 921000430}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000440
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_Name
+      value: Vine_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 71.236
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 70.090
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+--- !u!4 &921000441 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+  m_PrefabInstance: {fileID: 921000440}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000450
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_Name
+      value: Moss_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 16.672
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 52.686
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+--- !u!4 &921000451 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+  m_PrefabInstance: {fileID: 921000450}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000460
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_Name
+      value: Vine_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 42.899
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 8.816
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+--- !u!4 &921000461 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: a7a03d02c6fc48b083601de039e28c41, type: 3}
+  m_PrefabInstance: {fileID: 921000460}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000470
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_Name
+      value: Moss_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 49.933
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 28.940
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+--- !u!4 &921000471 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+  m_PrefabInstance: {fileID: 921000470}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000480
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_Name
+      value: Moss_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.439
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.114
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+--- !u!4 &921000481 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 824b4d5c90f74a4981d2471e1436de9f, type: 3}
+  m_PrefabInstance: {fileID: 921000480}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000490
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Left_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 51.772
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 70.089
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+--- !u!4 &921000491 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+  m_PrefabInstance: {fileID: 921000490}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000500
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Left_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -12.767
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 8.963
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+--- !u!4 &921000501 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+  m_PrefabInstance: {fileID: 921000500}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000510
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Left_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.897
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -12.890
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+--- !u!4 &921000511 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+  m_PrefabInstance: {fileID: 921000510}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000520
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Right_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 77.586
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -14.342
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+--- !u!4 &921000521 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+  m_PrefabInstance: {fileID: 921000520}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000530
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Left_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 59.699
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -8.679
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+--- !u!4 &921000531 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+  m_PrefabInstance: {fileID: 921000530}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000540
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Right_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 125.812
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 77.402
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+--- !u!4 &921000541 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+  m_PrefabInstance: {fileID: 921000540}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000550
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Left_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 189.097
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 95.758
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+--- !u!4 &921000551 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+  m_PrefabInstance: {fileID: 921000550}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000560
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Right_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 18.292
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 19.802
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+--- !u!4 &921000561 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+  m_PrefabInstance: {fileID: 921000560}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000570
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Right_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 141.907
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 74.873
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+--- !u!4 &921000571 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+  m_PrefabInstance: {fileID: 921000570}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000580
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Left_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 138.595
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 81.197
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+--- !u!4 &921000581 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+  m_PrefabInstance: {fileID: 921000580}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000590
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Right_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 77.541
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.191
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+--- !u!4 &921000591 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+  m_PrefabInstance: {fileID: 921000590}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000600
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Left_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 67.578
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.928
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+--- !u!4 &921000601 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+  m_PrefabInstance: {fileID: 921000600}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000610
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Right_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 198.433
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 96.770
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+--- !u!4 &921000611 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+  m_PrefabInstance: {fileID: 921000610}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000620
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Left_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 72.675
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 54.621
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+--- !u!4 &921000621 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+  m_PrefabInstance: {fileID: 921000620}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000630
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Right_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 60.042
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 12.712
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+--- !u!4 &921000631 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+  m_PrefabInstance: {fileID: 921000630}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000640
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 41fbc04d358746d498d2559b1b20dd12, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Left_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 41fbc04d358746d498d2559b1b20dd12, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 58.827
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 41fbc04d358746d498d2559b1b20dd12, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 12.637
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 41fbc04d358746d498d2559b1b20dd12, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 41fbc04d358746d498d2559b1b20dd12, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 41fbc04d358746d498d2559b1b20dd12, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 41fbc04d358746d498d2559b1b20dd12, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 41fbc04d358746d498d2559b1b20dd12, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 41fbc04d358746d498d2559b1b20dd12, type: 3}
+--- !u!4 &921000641 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 41fbc04d358746d498d2559b1b20dd12, type: 3}
+  m_PrefabInstance: {fileID: 921000640}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000650
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Right_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 70.385
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 54.423
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+--- !u!4 &921000651 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 36f944e80c1a4335a45dd9f1240424e6, type: 3}
+  m_PrefabInstance: {fileID: 921000650}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000660
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Right_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 7.138
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 36.957
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+--- !u!4 &921000661 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+  m_PrefabInstance: {fileID: 921000660}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000670
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Right_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 60.837
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 77.747
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+--- !u!4 &921000671 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+  m_PrefabInstance: {fileID: 921000670}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000680
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Left_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 149.885
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 83.964
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+--- !u!4 &921000681 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 3e590fa5bde0468dbbf35c61995d814d, type: 3}
+  m_PrefabInstance: {fileID: 921000680}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000690
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Right_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 107.153
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 42.160
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+--- !u!4 &921000691 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+  m_PrefabInstance: {fileID: 921000690}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000700
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Right_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 168.280
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 81.365
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+--- !u!4 &921000701 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 06f33b4be7124b9abfe9311d2223cb6d, type: 3}
+  m_PrefabInstance: {fileID: 921000700}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000710
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Right_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 70.332
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 56.600
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+--- !u!4 &921000711 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+  m_PrefabInstance: {fileID: 921000710}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000720
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Right_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 29.105
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 45.010
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+--- !u!4 &921000721 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 23ece4bfc3d442ed825bc72ab6012d3c, type: 3}
+  m_PrefabInstance: {fileID: 921000720}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &921000730
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 920000001}
+    m_Modifications:
+    - target: {fileID: 100001, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_Name
+      value: Wall_Moss_Left_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 61.120
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.038
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+--- !u!4 &921000731 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100002, guid: 0d6460a67d0a46d0ab6ca36591958d8e, type: 3}
+  m_PrefabInstance: {fileID: 921000730}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 920000001}
   - {fileID: 900000002}
   - {fileID: 2694019865143940695}
   - {fileID: 619394802}
