@@ -173,7 +173,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 100003, guid: c314dc8ca70e4fa2833d4c441e9827d7, type: 3}
       propertyPath: m_Size.x
-      value: 37.839233
+      value: 34.514328
       objectReference: {fileID: 0}
     - target: {fileID: 100003, guid: c314dc8ca70e4fa2833d4c441e9827d7, type: 3}
       propertyPath: m_Size.y
@@ -181,7 +181,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 100003, guid: c314dc8ca70e4fa2833d4c441e9827d7, type: 3}
       propertyPath: m_Offset.x
-      value: -1.0803833
+      value: 0.5820694
       objectReference: {fileID: 0}
     - target: {fileID: 100003, guid: c314dc8ca70e4fa2833d4c441e9827d7, type: 3}
       propertyPath: m_Offset.y
