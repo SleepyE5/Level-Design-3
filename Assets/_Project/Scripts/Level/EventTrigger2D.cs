@@ -2,8 +2,8 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.Events;
 
-// Does something when the player walks in, or presses interact inside it.
-// Shows text, turns objects on or off, plays a sound and fires an event for anything else.
+// Fires when the player walks in or presses interact inside it.
+// Can show text, toggle objects, play a sound, or call a UnityEvent for anything else
 [RequireComponent(typeof(Collider2D))]
 public class EventTrigger2D : MonoBehaviour, IResettable
 {
@@ -133,7 +133,7 @@ public class EventTrigger2D : MonoBehaviour, IResettable
     {
         if (frozenPlayer != null)
         {
-            // Restore the captured player's input even if they leave the trigger before the text ends.
+            // give input back even if they walk out before the text finishes
             frozenPlayer.InputEnabled = true;
         }
         frozenPlayer = null;

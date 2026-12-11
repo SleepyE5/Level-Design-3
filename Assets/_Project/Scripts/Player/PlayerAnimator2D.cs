@@ -2,8 +2,8 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-// Picks an animation state from the player's movement.
-// Either drop sprite frames into the clips below, or assign an Animator and use the parameter names in SETUP.md.
+// Picks an animation from the player's movement.
+// Use the sprite frame clips below, or an Animator with the params listed in SETUP.md
 public class PlayerAnimator2D : MonoBehaviour
 {
     public enum State
@@ -118,7 +118,7 @@ public class PlayerAnimator2D : MonoBehaviour
     private State PickState()
     {
         Vector2 v = player.Velocity;
-        // Check swing, dash, and wall states before the general airborne and grounded states.
+        // order matters, swing/dash/wall go before air and ground
         if (player.IsSwinging)
         {
             return State.Swing;

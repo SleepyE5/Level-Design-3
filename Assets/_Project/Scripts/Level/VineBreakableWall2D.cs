@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.Events;
 
-// A solid wall that breaks when the player swings into it with enough impact speed.
+// Solid wall that breaks if the player swings into it fast enough
 [RequireComponent(typeof(Collider2D))]
 public class VineBreakableWall2D : MonoBehaviour, IResettable
 {
@@ -40,7 +40,7 @@ public class VineBreakableWall2D : MonoBehaviour, IResettable
         bool strongImpact = false;
         for (int i = 0; i < collision.contactCount; i++)
         {
-            // Project velocity onto the contact normal so sideways swing speed cannot break the wall.
+            // only count speed into the wall, not sideways swing speed
             if (Mathf.Abs(Vector2.Dot(impactVelocity, collision.GetContact(i).normal)) >= minImpactSpeed)
             {
                 strongImpact = true;

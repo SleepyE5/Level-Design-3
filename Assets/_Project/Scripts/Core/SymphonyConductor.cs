@@ -83,7 +83,7 @@ public class SymphonyConductor : MonoBehaviour
         {
             return;
         }
-        // Start all stems together so fading in later layers keeps them in sync.
+        // start every stem at once so the layers stay in sync
         foreach (MusicLayer layer in layers)
         {
             if (layer.Source == null)

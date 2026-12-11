@@ -76,7 +76,7 @@ public class CrateButton2D : MonoBehaviour, IResettable
 
                 Bounds crateBounds = candidate.bounds;
                 float bottomDelta = crateBounds.min.y - buttonBounds.min.y;
-                // A press counts only when a crate sits at floor height and overlaps horizontally.
+                // crate has to be sitting on the floor and actually over the button
                 if (Mathf.Abs(bottomDelta) <= heightTolerance &&
                     crateBounds.max.x > buttonBounds.min.x &&
                     crateBounds.min.x < buttonBounds.max.x)

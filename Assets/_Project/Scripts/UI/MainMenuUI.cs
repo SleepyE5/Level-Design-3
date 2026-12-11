@@ -54,7 +54,7 @@ public class MainMenuUI : MonoBehaviour
 
         for (int i = 0; i < levelButtons.Length; i++)
         {
-            // Keep each callback tied to its own scene index.
+            // copy so each button keeps its own index
             int index = i;
             if (levelButtons[i] != null)
             {

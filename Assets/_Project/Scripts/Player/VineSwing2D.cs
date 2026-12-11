@@ -373,7 +373,7 @@ public class VineSwing2D : MonoBehaviour
         {
             return false;
         }
-        // Route around visible corners along the shortest clear path.
+        // wrap the rope around corners it can see
         List<WrapPoint> route = new List<WrapPoint>();
         for (int index = previous[1]; index > 1; index = previous[index])
             route.Add(candidates[index - 2]);
@@ -404,7 +404,7 @@ public class VineSwing2D : MonoBehaviour
             return;
         }
 
-        // A bounding rectangle keeps the rope outside other collider shapes.
+        // use the bounds so the rope stays outside odd collider shapes
         Bounds bounds = obstacle.bounds;
         for (int x = -1; x <= 1; x += 2)
             for (int y = -1; y <= 1; y += 2)

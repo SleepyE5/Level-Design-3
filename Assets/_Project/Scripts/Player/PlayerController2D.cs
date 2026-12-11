@@ -260,7 +260,7 @@ public class PlayerController2D : MonoBehaviour
             groundHit.attachedRigidbody.TryGetComponent(out groundPlatform);
         }
 
-        // Compare vertical speed to the platform, not world space.
+        // relative to the platform, not world space
         float relativeVy = rb.linearVelocity.y - PlatformVelocity.y;
         IsGrounded = groundHit != null && relativeVy <= 0.1f;
         GroundCollider = IsGrounded ? groundHit : null;
@@ -505,7 +505,7 @@ public class PlayerController2D : MonoBehaviour
 
         bool onWall = wallDirection != 0 || Time.time - lastWallTime <= profile.WallCoyoteTime;
         int wallSide = wallDirection != 0 ? wallDirection : lastWallDirection;
-        // Block consecutive jumps from the same wall.
+        // can't jump off the same wall twice in a row
         if (onWall && !profile.AllowRepeatWallJumps && wallSide == lastWallJumpSide)
         {
             onWall = false;
@@ -777,7 +777,7 @@ public class PlayerController2D : MonoBehaviour
     // Flow / momentum meter
     private void UpdateFlow(float dt)
     {
-        // Riding a platform alone should not build flow.
+        // just riding a platform shouldn't build flow
         float horizontalSpeed = Mathf.Abs(rb.linearVelocity.x - PlatformVelocity.x);
         bool flowing = IsDashing || horizontalSpeed >= profile.MaxRunSpeed * profile.FlowSpeedThreshold;
 

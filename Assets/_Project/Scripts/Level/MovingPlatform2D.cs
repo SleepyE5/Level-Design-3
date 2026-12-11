@@ -51,7 +51,7 @@ public class MovingPlatform2D : MonoBehaviour, IResettable, IPlatformVelocity
 
         if (!loop)
         {
-            // Fold the second half of the cycle back over the path for the return leg.
+            // second half of the cycle runs the path backwards
             progress *= 2f;
             if (progress > 1f)
             {

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// Player sound effects. Leave any clip empty to skip that sound.
+// Player sounds, leave a clip empty to skip it
 [RequireComponent(typeof(PlayerController2D))]
 public class PlayerAudio2D : MonoBehaviour
 {
