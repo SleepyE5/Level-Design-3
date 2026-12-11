@@ -24957,6 +24957,14 @@ PrefabInstance:
       propertyPath: onPlayerEnter.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: bf09936710ed4ecd923b5861b27c94c0, type: 3}
+      propertyPath: messages.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: bf09936710ed4ecd923b5861b27c94c0, type: 3}
+      propertyPath: 'messages.Array.data[0]'
+      value: Hold E (or a bumper) near a green anchor to swing. Let go to fly off.
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -26223,6 +26231,14 @@ PrefabInstance:
     - target: {fileID: 100004, guid: bf09936710ed4ecd923b5861b27c94c0, type: 3}
       propertyPath: onPlayerEnter.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: bf09936710ed4ecd923b5861b27c94c0, type: 3}
+      propertyPath: messages.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: bf09936710ed4ecd923b5861b27c94c0, type: 3}
+      propertyPath: 'messages.Array.data[0]'
+      value: Let go of the swing, then dash (Shift or X) to smash through the crates.
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

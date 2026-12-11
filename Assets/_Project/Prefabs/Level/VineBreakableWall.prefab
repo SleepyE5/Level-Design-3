@@ -150,7 +150,7 @@ MonoBehaviour:
   minImpactSpeed: 8
   keepPlayerMomentum: 1
   breakEffectPrefab: {fileID: 0}
-  breakSound: {fileID: 0}
+  breakSound: {fileID: 8300000, guid: f1160a7232564692bf10b689844f52c4, type: 3}
   onBroken:
     m_PersistentCalls:
       m_Calls: []

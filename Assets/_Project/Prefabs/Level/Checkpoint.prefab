@@ -111,7 +111,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 16329c71ebfea9f469a36a2b10b146a9, type: 3}
   - {fileID: 21300000, guid: d85b4e89c410a3140a11f898249c43ec, type: 3}
   activateFramesPerSecond: 12
-  activateSound: {fileID: 0}
+  activateSound: {fileID: 8300000, guid: 33f1d4196164473e90e6b71ed26cdd23, type: 3}
   onActivated:
     m_PersistentCalls:
       m_Calls: []

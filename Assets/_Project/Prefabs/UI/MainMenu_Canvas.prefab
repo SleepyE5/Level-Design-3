@@ -149,8 +149,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5299a47eaf7a48ddacd3b92899080c58, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  click: {fileID: 0}
-  hover: {fileID: 0}
+  click: {fileID: 8300000, guid: c36aeba1294f4125922e4a0bfe6d4615, type: 3}
+  hover: {fileID: 8300000, guid: 2ff3e205f0d041ba90ebe2ddbe05fb9c, type: 3}
   volume: 0.8
 --- !u!114 &100087
 MonoBehaviour:

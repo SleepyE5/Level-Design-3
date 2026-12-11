@@ -275,20 +275,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 18d884b47765423686633554b85a4d6b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  jump: {fileID: 0}
-  wallJump: {fileID: 0}
-  wallRunJump: {fileID: 0}
-  land: {fileID: 0}
+  jump: {fileID: 8300000, guid: 78e3569e39194065a7f6ca608a4e35f7, type: 3}
+  wallJump: {fileID: 8300000, guid: 2a9641ce66424bb4bcd56971e4f5f37a, type: 3}
+  wallRunJump: {fileID: 8300000, guid: b56181cfbe68442db61c33593371b697, type: 3}
+  land: {fileID: 8300000, guid: 7481f807982240f3aa0b5cad4b4a77da, type: 3}
   landMinSpeed: 4
   landLoudSpeed: 20
-  footsteps: []
+  footsteps:
+  - {fileID: 8300000, guid: 4f616e3005394254a26aecdb97a7ed51, type: 3}
+  - {fileID: 8300000, guid: f2fff9fe24794010947c9965b46a5f39, type: 3}
   stepInterval: 0.3
   stepMinSpeed: 1
-  dash: {fileID: 0}
-  wallRunStart: {fileID: 0}
-  swingGrab: {fileID: 0}
-  swingRelease: {fileID: 0}
-  respawn: {fileID: 0}
+  dash: {fileID: 8300000, guid: 68ef5b49a0ea49d69907d49c54da3013, type: 3}
+  wallRunStart: {fileID: 8300000, guid: 65bf77c1ae7c46bf839dbabac26dfbed, type: 3}
+  swingGrab: {fileID: 8300000, guid: ab3e7b015e2e463a860802ee6aa65e21, type: 3}
+  swingRelease: {fileID: 8300000, guid: e3ae5a580f7b429d8f8012867d8f9187, type: 3}
+  respawn: {fileID: 8300000, guid: ff779048c1954039bc6dc4762ee2217f, type: 3}
   volume: 1
   pitchVariation: 0.05
 --- !u!1 &100007
