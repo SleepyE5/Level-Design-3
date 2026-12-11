@@ -41,7 +41,7 @@ public class CraneSwingPlatform2DEditor : Editor
         SpriteRenderer pivot = serializedObject.FindProperty("pivotMarker").objectReferenceValue as SpriteRenderer;
         if (previewRoot == null)
         {
-            // Preview objects are temporary and must not be saved into the scene.
+            // preview only, don't save it into the scene
             previewRoot = new GameObject("Crane Preview") { hideFlags = HideFlags.HideAndDontSave };
             cablePreview = new GameObject("Cable").AddComponent<SpriteRenderer>();
             cablePreview.transform.SetParent(previewRoot.transform);

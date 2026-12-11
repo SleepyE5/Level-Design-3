@@ -122,7 +122,7 @@ public class CheckpointManager : MonoBehaviour
 
         for (int i = resettables.Count - 1; i >= 0; i--)
         {
-            // Prune destroyed Unity objects before resetting the remaining level objects.
+            // drop anything that got destroyed first
             if (resettables[i] is UnityEngine.Object obj && obj == null)
             {
                 resettables.RemoveAt(i);

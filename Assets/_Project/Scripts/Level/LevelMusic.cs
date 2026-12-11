@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// Starts this scene's music. The same clip keeps playing across scenes without restarting.
+// Starts the scene's music, same clip carries over between scenes without restarting
 public class LevelMusic : MonoBehaviour
 {
     [SerializeField] private AudioClip music;

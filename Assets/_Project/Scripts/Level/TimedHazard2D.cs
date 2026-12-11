@@ -39,7 +39,7 @@ public class TimedHazard2D : MonoBehaviour
     {
         float progress = Mathf.Repeat(CycleClock.Time / Mathf.Max(0.01f, cycleDuration) + phaseOffset, 1f);
         bool active = progress < activeFraction;
-        // Start the warning in the cycle's final warning window.
+        // warning flash at the end of the off phase
         bool warning = !active && progress >= 1f - warningTime / Mathf.Max(0.01f, cycleDuration);
 
         if (active != IsActive || !initialized)

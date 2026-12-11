@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// Prevents dashing while the player overlaps this trigger.
+// No dashing while the player is inside this trigger
 [RequireComponent(typeof(Collider2D))]
 public class NoDashZone2D : MonoBehaviour
 {

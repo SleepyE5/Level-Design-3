@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// Smooth follow with look-ahead. Narrower screens zoom out so the 16:9 view always fits.
+// Smooth follow with look-ahead, zooms out on narrow screens so the 16:9 view fits
 public class CameraFollow2D : MonoBehaviour
 {
     [SerializeField] private Transform target;
@@ -68,7 +68,7 @@ public class CameraFollow2D : MonoBehaviour
 
         UpdateBounds();
         Vector3 desiredPosition = ClampToBounds(GetTargetPosition());
-        // Smooth toward the new limit rather than snapping when zones have different edges.
+        // ease to the new limits instead of snapping between zones
         transform.position = Vector3.SmoothDamp(transform.position, desiredPosition, ref velocity, smoothTime);
     }
 
@@ -78,7 +78,7 @@ public class CameraFollow2D : MonoBehaviour
         {
             return;
         }
-        // Keep the reference horizontal view visible on narrower screens.
+        // keep the full 16:9 width on narrower screens
         lastAspect = cam.aspect;
         cam.orthographicSize = cam.aspect < referenceAspect ? referenceSize * referenceAspect / cam.aspect : referenceSize;
     }
@@ -142,7 +142,7 @@ public class CameraFollow2D : MonoBehaviour
         float totalWeight = 0f;
         Vector2 targetPosition = target.position;
 
-        // Blend equally important overlapping zones as the player crosses their edges.
+        // blend overlapping zones with the same priority
         foreach (CameraBounds2D zone in CameraBounds2D.ActiveBounds)
         {
             if (zone == null || zone.Priority != activeBounds.Priority || !zone.Contains(targetPosition))

@@ -68,7 +68,7 @@ public class CameraBounds2D : MonoBehaviour
             return;
         }
 
-        // The camera is clamped to the world-aligned rectangle, including if this object is rotated.
+        // clamps to the world-aligned box even if this is rotated
         Bounds bounds = collider.bounds;
         Gizmos.color = new Color(0.25f, 0.8f, 1f, 1f);
         Gizmos.DrawWireCube(bounds.center, bounds.size);

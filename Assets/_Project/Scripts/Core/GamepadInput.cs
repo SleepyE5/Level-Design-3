@@ -5,7 +5,7 @@ using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.Controls;
 #endif
 
-// Gamepad input through the Input System. Standard pads use Xbox positions (South = A).
+// Gamepad input via the Input System, buttons use Xbox positions (South = A)
 public static class GamepadInput
 {
     private const float StickDeadZone = 0.2f;

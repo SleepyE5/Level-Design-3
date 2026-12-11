@@ -1,7 +1,7 @@
 using System.Collections;
 using UnityEngine;
 
-// Plays sound effects and music. Created on first use and kept between scenes.
+// Sound effects and music, made on first use and kept between scenes
 public class AudioManager : MonoBehaviour
 {
     [SerializeField] private int sfxVoices = 12;
@@ -146,7 +146,7 @@ public class AudioManager : MonoBehaviour
 
     private IEnumerator CrossFade(AudioClip clip, float volume, float fadeTime)
     {
-        // Alternate sources so the current track can fade out while the next fades in.
+        // swap between two sources so tracks can crossfade
         AudioSource from = musicSources[activeMusic];
         activeMusic = 1 - activeMusic;
         AudioSource to = musicSources[activeMusic];

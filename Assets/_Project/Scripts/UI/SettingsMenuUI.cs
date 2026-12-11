@@ -257,7 +257,7 @@ public class SettingsMenuUI : MonoBehaviour
 
     private void ListenForKey()
     {
-        // Skip the opening frame so its key isn't captured as the new binding.
+        // skip a frame or the key that opened this gets bound
         if (Time.frameCount == waitStartFrame)
         {
             return;

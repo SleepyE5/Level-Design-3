@@ -105,7 +105,7 @@ public class GameHUD : MonoBehaviour
             return;
         }
 
-        // Use unscaled time so the meter still moves while paused.
+        // unscaled so it still animates when paused
         displayedFlow = Mathf.Lerp(displayedFlow, player.CurrentFlow, 1f - Mathf.Exp(-flowSmoothing * Time.unscaledDeltaTime));
 
         if (flowFill != null)
