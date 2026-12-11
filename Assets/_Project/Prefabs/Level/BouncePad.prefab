@@ -124,3 +124,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ebbeae557785634db7632a7d4295ac8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  bounceSound: {fileID: 8300000, guid: 97e4320654034d04a6dc7693a1005df7, type: 3}

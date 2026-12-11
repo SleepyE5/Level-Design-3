@@ -169,3 +169,6 @@ Packages/packages-lock.json linguist-generated
 
 # Exceptions for .asset files such as lightning pre-baking
 LightingData.asset     binary
+
+# Small sound effects stay in plain git
+Assets/_Project/Audio/SFX/*.wav -filter -diff -merge binary

@@ -151,7 +151,7 @@ MonoBehaviour:
   isFinalLevel: 0
   loadDelay: 0.75
   freezePlayer: 1
-  completeSound: {fileID: 0}
+  completeSound: {fileID: 8300000, guid: e794205ce6c448a2a5047823231ef049, type: 3}
   onLevelComplete:
     m_PersistentCalls:
       m_Calls: []
